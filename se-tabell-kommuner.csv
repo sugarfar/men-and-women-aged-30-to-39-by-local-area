@@ -1,0 +1,313 @@
+level,area,men_per_100_women_living_alone_or_lone_parent,ratio_flag,men_living_alone_or_lone_parent_30_39,women_living_alone_or_lone_parent_30_39,men_per_100_women_all_30_39,county
+municipality,Hällefors,215,*,133,62,117,Örebro län
+municipality,Hagfors,206,,247,120,119,Värmlands län
+municipality,Ljusnarsberg,202,*,101,50,126,Örebro län
+municipality,Storuman,200,*,104,52,126,Västerbottens län
+municipality,Askersund,198,*,190,96,117,Örebro län
+municipality,Tingsryd,195,,216,111,118,Kronobergs län
+municipality,Arvidsjaur,191,*,143,75,113,Norrbottens län
+municipality,Skövde,188,,1456,776,114,Västra Götalands län
+municipality,Strömsund,186,,233,125,115,Jämtlands län
+municipality,Boden,186,,715,384,119,Norrbottens län
+municipality,Olofström,186,,264,142,118,Blekinge län
+municipality,Färgelanda,184,*,123,67,112,Västra Götalands län
+municipality,Uppvidinge,183,*,159,87,119,Kronobergs län
+municipality,Emmaboda,181,*,156,86,113,Kalmar län
+municipality,Skellefteå,180,,1819,1008,117,Västerbottens län
+municipality,Dals-Ed,179,*,109,61,123,Västra Götalands län
+municipality,Mariestad,178,,501,281,113,Västra Götalands län
+municipality,Markaryd,178,,178,100,115,Kronobergs län
+municipality,Oskarshamn,176,,578,329,120,Kalmar län
+municipality,Vansbro,175,*,131,75,111,Dalarnas län
+municipality,Kalix,174,,303,174,117,Norrbottens län
+municipality,Torsås,174,*,125,72,111,Kalmar län
+municipality,Åtvidaberg,173,,183,106,112,Östergötlands län
+municipality,Aneby,172,*,110,64,108,Jönköpings län
+municipality,Karlskrona,171,,1342,785,114,Blekinge län
+municipality,Vetlanda,171,,480,281,111,Jönköpings län
+municipality,Gislaved,171,,464,272,108,Jönköpings län
+municipality,Ånge,170,,201,118,120,Västernorrlands län
+municipality,Älvdalen,170,*,117,69,115,Dalarnas län
+municipality,Sotenäs,168,*,131,78,115,Västra Götalands län
+municipality,Hylte,167,*,150,90,108,Hallands län
+municipality,Vännäs,166,*,156,94,103,Västerbottens län
+municipality,Malung-Sälen,166,,217,131,110,Dalarnas län
+municipality,Kiruna,164,,652,397,124,Norrbottens län
+municipality,Bengtsfors,164,*,146,89,111,Västra Götalands län
+municipality,Karlsborg,164,*,121,74,109,Västra Götalands län
+municipality,Älvsbyn,163,,174,107,113,Norrbottens län
+municipality,Vimmerby,162,,279,172,110,Kalmar län
+municipality,Örnsköldsvik,161,,1056,655,108,Västernorrlands län
+municipality,Hofors,161,,191,119,111,Gävleborgs län
+municipality,Mullsjö,159,*,110,69,107,Jönköpings län
+municipality,Ljungby,159,,522,329,111,Kronobergs län
+municipality,Ovanåker,158,,201,127,103,Gävleborgs län
+municipality,Luleå,157,,1973,1258,115,Norrbottens län
+municipality,Vilhelmina,156,*,133,85,123,Västerbottens län
+municipality,Årjäng,156,,172,110,109,Värmlands län
+municipality,Haparanda,156,,176,113,126,Norrbottens län
+municipality,Lysekil,156,,235,151,112,Västra Götalands län
+municipality,Ludvika,155,,679,439,110,Dalarnas län
+municipality,Lindesberg,155,,433,280,109,Örebro län
+municipality,Vaggeryd,155,,221,143,102,Jönköpings län
+municipality,Värnamo,154,,619,402,109,Jönköpings län
+municipality,Robertsfors,153,*,107,70,103,Västerbottens län
+municipality,Pajala,152,*,82,54,113,Norrbottens län
+municipality,Smedjebacken,152,,208,137,106,Dalarnas län
+municipality,Gnosjö,152,*,138,91,119,Jönköpings län
+municipality,Grums,151,,193,128,117,Värmlands län
+municipality,Håbo,150,,377,252,106,Uppsala län
+municipality,Lidköping,150,,782,523,107,Västra Götalands län
+municipality,Mjölby,149,,541,362,110,Östergötlands län
+municipality,Munkfors,149,*,88,59,114,Värmlands län
+municipality,Nordmaling,148,*,92,62,102,Västerbottens län
+municipality,Linköping,148,,3926,2646,111,Östergötlands län
+municipality,Munkedal,148,,195,132,101,Västra Götalands län
+municipality,Torsby,148,,195,132,115,Värmlands län
+municipality,Mönsterås,148,,214,145,108,Kalmar län
+municipality,Karlskoga,147,,670,455,112,Örebro län
+municipality,Sävsjö,146,,155,106,106,Jönköpings län
+municipality,Härnösand,146,,502,344,106,Västernorrlands län
+municipality,Gällivare,146,,488,335,116,Norrbottens län
+municipality,Tidaholm,145,,234,161,108,Västra Götalands län
+municipality,Skara,145,,375,259,109,Västra Götalands län
+municipality,Jönköping,143,,3022,2106,110,Jönköpings län
+municipality,Karlshamn,143,,605,422,103,Blekinge län
+municipality,Finspång,143,,437,305,103,Östergötlands län
+municipality,Bräcke,143,*,106,74,121,Jämtlands län
+municipality,Ronneby,143,,461,322,104,Blekinge län
+municipality,Gullspång,143,*,73,51,108,Västra Götalands län
+municipality,Umeå,143,,3289,2306,109,Västerbottens län
+municipality,Alvesta,142,,323,227,104,Kronobergs län
+municipality,Herrljunga,142,,165,116,114,Västra Götalands län
+municipality,Heby,142,,274,193,113,Uppsala län
+municipality,Gagnef,141,*,140,99,106,Dalarnas län
+municipality,Hjo,141,,145,103,103,Västra Götalands län
+municipality,Götene,141,,211,150,105,Västra Götalands län
+municipality,Lycksele,141,,267,190,109,Västerbottens län
+municipality,Lilla Edet,140,,233,166,110,Västra Götalands län
+municipality,Nässjö,140,,561,400,109,Jönköpings län
+municipality,Ljusdal,140,,307,219,105,Gävleborgs län
+municipality,Säffle,140,,277,198,110,Värmlands län
+municipality,Hallsberg,140,,278,199,103,Örebro län
+municipality,Vara,139,,248,178,109,Västra Götalands län
+municipality,Hultsfred,139,,203,146,107,Kalmar län
+municipality,Piteå,139,,832,599,105,Norrbottens län
+municipality,Arvika,139,,493,355,109,Värmlands län
+municipality,Vårgårda,139,,211,152,108,Västra Götalands län
+municipality,Tranås,139,,344,248,107,Jönköpings län
+municipality,Västervik,139,,642,463,106,Kalmar län
+municipality,Oxelösund,139,,248,179,112,Södermanlands län
+municipality,Leksand,138,,243,176,105,Dalarnas län
+municipality,Hörby,138,,262,190,104,Skåne län
+municipality,Laholm,138,,336,244,101,Hallands län
+municipality,Nybro,138,,381,277,106,Kalmar län
+municipality,Forshaga,137,,195,142,102,Värmlands län
+municipality,Filipstad,137,,203,148,114,Värmlands län
+municipality,Mellerud,137,,141,103,107,Västra Götalands län
+municipality,Arboga,137,,295,216,106,Västmanlands län
+municipality,Boxholm,137,*,86,63,106,Östergötlands län
+municipality,Sölvesborg,137,,273,200,105,Blekinge län
+municipality,Vadstena,136,*,120,88,102,Östergötlands län
+municipality,Hallstahammar,136,,306,225,102,Västmanlands län
+municipality,Timrå,136,,299,220,108,Västernorrlands län
+municipality,Kalmar,136,,1558,1149,108,Kalmar län
+municipality,Söderhamn,135,,468,346,105,Gävleborgs län
+municipality,Östhammar,135,,388,287,102,Uppsala län
+municipality,Vallentuna,135,,474,351,104,Stockholms län
+municipality,Älmhult,135,,247,183,101,Kronobergs län
+municipality,Krokom,135,,213,158,95,Jämtlands län
+municipality,Karlstad,134,,2371,1766,109,Värmlands län
+municipality,Mark,134,,532,397,100,Västra Götalands län
+municipality,Laxå,134,*,83,62,102,Örebro län
+municipality,Grästorp,134,*,95,71,105,Västra Götalands län
+municipality,Nykvarn,133,,188,141,104,Stockholms län
+municipality,Söderköping,133,,205,154,98,Östergötlands län
+municipality,Kramfors,133,,310,233,111,Västernorrlands län
+municipality,Töreboda,133,,145,109,103,Västra Götalands län
+municipality,Kristinehamn,133,,480,361,107,Värmlands län
+municipality,Hammarö,133,,207,156,90,Värmlands län
+municipality,Hudiksvall,133,,756,570,107,Gävleborgs län
+municipality,Borlänge,132,,1161,877,110,Dalarnas län
+municipality,Eksjö,132,,323,244,105,Jönköpings län
+municipality,Nordanstig,132,,166,126,105,Gävleborgs län
+municipality,Östra Göinge,131,,226,172,103,Skåne län
+municipality,Motala,131,,787,599,105,Östergötlands län
+municipality,Ockelbo,131,*,98,75,106,Gävleborgs län
+municipality,Falkenberg,131,,687,526,104,Hallands län
+municipality,Vindeln,130,*,73,56,92,Västerbottens län
+municipality,Upplands-Bro,130,,577,443,105,Stockholms län
+municipality,Mora,130,,375,288,106,Dalarnas län
+municipality,Sala,130,,415,319,105,Västmanlands län
+municipality,Osby,130,,199,153,99,Skåne län
+municipality,Säter,130,,191,147,103,Dalarnas län
+municipality,Tierp,130,,379,292,106,Uppsala län
+municipality,Kinda,130,,157,121,103,Östergötlands län
+municipality,Sandviken,130,,774,597,104,Gävleborgs län
+municipality,Valdemarsvik,129,*,88,68,106,Östergötlands län
+municipality,Halmstad,129,,1956,1512,106,Hallands län
+municipality,Sundsvall,129,,2109,1632,106,Västernorrlands län
+municipality,Härjedalen,129,,177,137,110,Jämtlands län
+municipality,Ängelholm,129,,678,525,105,Skåne län
+municipality,Varberg,129,,988,766,101,Hallands län
+municipality,Norrtälje,129,,1215,942,107,Stockholms län
+municipality,Sunne,129,,210,163,106,Värmlands län
+municipality,Nora,129,,179,139,97,Örebro län
+municipality,Lund,129,,2407,1871,104,Skåne län
+municipality,Vingåker,129,*,126,98,107,Södermanlands län
+municipality,Örkelljunga,128,,181,141,103,Skåne län
+municipality,Tibro,128,,200,156,103,Västra Götalands län
+municipality,Katrineholm,128,,691,540,106,Södermanlands län
+municipality,Surahammar,128,,171,134,104,Västmanlands län
+municipality,Stenungsund,128,,430,337,101,Västra Götalands län
+municipality,Klippan,128,,287,225,103,Skåne län
+municipality,Kumla,127,,400,314,102,Örebro län
+municipality,Tjörn,127,,173,136,100,Västra Götalands län
+municipality,Lekeberg,127,,131,103,99,Örebro län
+municipality,Eda,127,,164,129,106,Värmlands län
+municipality,Växjö,127,,1860,1465,106,Kronobergs län
+municipality,Kungälv,127,,780,615,100,Västra Götalands län
+municipality,Södertälje,127,,1837,1452,108,Stockholms län
+municipality,Mölndal,126,,1447,1144,105,Västra Götalands län
+municipality,Alingsås,125,,719,573,99,Västra Götalands län
+municipality,Degerfors,125,,163,130,108,Örebro län
+municipality,Trollhättan,125,,1259,1006,107,Västra Götalands län
+municipality,Avesta,125,,473,378,103,Dalarnas län
+municipality,Ulricehamn,125,,364,291,103,Västra Götalands län
+municipality,Orsa,125,,140,112,111,Dalarnas län
+municipality,Rättvik,125,,160,128,107,Dalarnas län
+municipality,Sollentuna,125,,1270,1016,103,Stockholms län
+municipality,Gotland,124,,953,768,102,Gotlands län
+municipality,Hässleholm,124,,924,746,103,Skåne län
+municipality,Solna,124,,2645,2136,109,Stockholms län
+municipality,Knivsta,124,,395,319,99,Uppsala län
+municipality,Köping,124,,479,387,104,Västmanlands län
+municipality,Täby,124,,1028,832,100,Stockholms län
+municipality,Bollnäs,123,,484,392,102,Gävleborgs län
+municipality,Borås,123,,2260,1833,106,Västra Götalands län
+municipality,Bromölla,123,,195,159,101,Skåne län
+municipality,Enköping,122,,911,744,105,Uppsala län
+municipality,Vänersborg,122,,737,603,106,Västra Götalands län
+municipality,Partille,122,,585,480,99,Västra Götalands län
+municipality,Falköping,122,,575,473,103,Västra Götalands län
+municipality,Ödeshög,121,*,85,70,102,Östergötlands län
+municipality,Fagersta,121,,246,203,101,Västmanlands län
+municipality,Tranemo,121,,178,147,99,Västra Götalands län
+municipality,Strömstad,121,,237,196,107,Västra Götalands län
+municipality,Hedemora,121,,290,240,103,Dalarnas län
+municipality,Åmål,120,,206,171,98,Västra Götalands län
+municipality,Åre,120,,318,264,101,Jämtlands län
+municipality,Ale,120,,432,359,100,Västra Götalands län
+municipality,Västerås,120,,3413,2838,104,Västmanlands län
+municipality,Uddevalla,120,,1069,889,105,Västra Götalands län
+municipality,Sollefteå,120,,328,274,102,Västernorrlands län
+municipality,Norrköping,120,,3074,2568,106,Östergötlands län
+municipality,Sjöbo,120,,310,259,102,Skåne län
+municipality,Simrishamn,120,,232,194,107,Skåne län
+municipality,Gävle,119,,2250,1885,105,Gävleborgs län
+municipality,Järfälla,119,,1937,1624,108,Stockholms län
+municipality,Flen,119,,217,182,110,Södermanlands län
+municipality,Bollebygd,119,*,113,95,98,Västra Götalands län
+municipality,Skinnskatteberg,119,*,63,53,96,Västmanlands län
+municipality,Tanum,119,,152,128,102,Västra Götalands län
+municipality,Kävlinge,118,,308,260,93,Skåne län
+municipality,Lessebo,118,*,103,87,100,Kronobergs län
+municipality,Österåker,118,,550,466,99,Stockholms län
+municipality,Mörbylånga,118,,167,142,96,Kalmar län
+municipality,Tyresö,117,,769,655,101,Stockholms län
+municipality,Kristianstad,117,,1388,1183,105,Skåne län
+municipality,Kil,117,,182,156,95,Värmlands län
+municipality,Tomelilla,116,,205,176,103,Skåne län
+municipality,Örebro,116,,3337,2882,106,Örebro län
+municipality,Borgholm,116,*,103,89,106,Kalmar län
+municipality,Eslöv,116,,568,491,102,Skåne län
+municipality,Göteborg,116,,15545,13440,108,Västra Götalands län
+municipality,Lidingö,115,,637,552,96,Stockholms län
+municipality,Haninge,115,,1859,1613,105,Stockholms län
+municipality,Jokkmokk,115,*,99,86,103,Norrbottens län
+municipality,Perstorp,115,,139,121,105,Skåne län
+municipality,Lomma,115,,149,130,89,Skåne län
+municipality,Falun,114,,1084,949,99,Dalarnas län
+municipality,Bjuv,114,,241,211,106,Skåne län
+municipality,Ystad,114,,449,395,96,Skåne län
+municipality,Strängnäs,113,,584,515,99,Södermanlands län
+municipality,Burlöv,113,,252,223,106,Skåne län
+municipality,Höganäs,113,,302,268,99,Skåne län
+municipality,Eskilstuna,113,,2095,1862,101,Södermanlands län
+municipality,Östersund,112,,1462,1306,102,Jämtlands län
+municipality,Trelleborg,112,,707,632,100,Skåne län
+municipality,Nyköping,112,,1050,941,102,Södermanlands län
+municipality,Härryda,111,,412,370,94,Västra Götalands län
+municipality,Berg,111,*,108,97,106,Jämtlands län
+municipality,Nynäshamn,111,,496,446,104,Stockholms län
+municipality,Huddinge,111,,1640,1476,102,Stockholms län
+municipality,Lerum,111,,361,325,92,Västra Götalands län
+municipality,Kungsör,111,,122,110,101,Västmanlands län
+municipality,Landskrona,111,,702,633,104,Skåne län
+municipality,Sigtuna,110,,863,786,106,Stockholms län
+municipality,Uppsala,110,,5021,4575,103,Uppsala län
+municipality,Nacka,109,,1494,1373,97,Stockholms län
+municipality,Svalöv,109,,198,182,102,Skåne län
+municipality,Trosa,109,,187,172,99,Södermanlands län
+municipality,Höör,109,,225,207,95,Skåne län
+municipality,Vaxholm,109,*,89,82,96,Stockholms län
+municipality,Upplands Väsby,108,,833,772,98,Stockholms län
+municipality,Älvkarleby,108,,151,140,100,Uppsala län
+municipality,Helsingborg,107,,2792,2602,103,Skåne län
+municipality,Habo,107,,122,114,90,Jönköpings län
+municipality,Botkyrka,106,,1340,1260,107,Stockholms län
+municipality,Essunga,106,*,92,87,98,Västra Götalands län
+municipality,Skurup,105,,217,206,101,Skåne län
+municipality,Öckerö,105,*,81,77,107,Västra Götalands län
+municipality,Värmdö,105,,539,515,98,Stockholms län
+municipality,Ragunda,103,*,81,79,95,Jämtlands län
+municipality,Danderyd,102,,269,263,92,Stockholms län
+municipality,Båstad,102,,159,156,97,Skåne län
+municipality,Norberg,101,*,83,82,100,Västmanlands län
+municipality,Åstorp,100,,208,207,101,Skåne län
+municipality,Stockholm,100,,23718,23797,101,Stockholms län
+municipality,Sundbyberg,99,,1813,1824,103,Stockholms län
+municipality,Svenljunga,99,,131,132,98,Västra Götalands län
+municipality,Kungsbacka,97,,733,753,93,Hallands län
+municipality,Malmö,97,,8744,9026,100,Skåne län
+municipality,Orust,96,,155,161,101,Västra Götalands län
+municipality,Ekerö,96,,196,204,86,Stockholms län
+municipality,Staffanstorp,94,,248,263,91,Skåne län
+municipality,Vellinge,94,,214,227,85,Skåne län
+municipality,Gnesta,89,,148,166,94,Södermanlands län
+municipality,Svedala,86,,226,264,89,Skåne län
+municipality,Salem,82,,159,194,91,Stockholms län
+municipality,Arjeplog,,,52,34,,Norrbottens län
+municipality,Bjurholm,,,31,15,,Västerbottens län
+municipality,Dorotea,,,45,21,,Västerbottens län
+municipality,Högsby,,,62,38,,Kalmar län
+municipality,Malå,,,47,35,,Västerbottens län
+municipality,Norsjö,,,75,42,,Västerbottens län
+municipality,Sorsele,,,34,25,,Västerbottens län
+municipality,Storfors,,,55,42,,Värmlands län
+municipality,Ydre,,,45,33,,Östergötlands län
+municipality,Åsele,,,39,31,,Västerbottens län
+municipality,Överkalix,,,59,32,,Norrbottens län
+municipality,Övertorneå,,,61,39,,Norrbottens län
+county,Norrbottens län,158,,5820,3684,115,
+county,Blekinge län,157,,2948,1881,109,
+county,Västerbottens län,154,,6312,4101,111,
+county,Jönköpings län,147,,6694,4546,108,
+county,Kalmar län,144,,4466,3110,108,
+county,Kronobergs län,140,,3602,2580,107,
+county,Västernorrlands län,138,,4800,3475,107,
+county,Värmlands län,138,,5722,4160,107,
+county,Östergötlands län,136,,9751,7176,107,
+county,Dalarnas län,132,,5602,4258,106,
+county,Gävleborgs län,128,,5688,4451,105,
+county,Örebro län,128,,6093,4778,106,
+county,Hallands län,125,,4848,3888,101,
+county,Gotlands län,124,,953,768,102,
+county,Västra Götalands län,124,,35299,28460,106,
+county,Västmanlands län,122,,5593,4571,104,
+county,Jämtlands län,121,,2697,2238,103,
+county,Uppsala län,116,,7893,6801,103,
+county,Södermanlands län,115,,5350,4650,102,
+county,Skåne län,108,,24553,22707,101,
+county,Stockholms län,107,,48430,45205,102,
+country,Riket,121,,203115,167478,104,

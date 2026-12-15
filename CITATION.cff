@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "Men and women aged 30 to 39 who are single, never married, living alone or not living in a couple, by local area: Denmark, Ireland, the Netherlands, Czechia, England and Wales, Germany and France"
-version: "2.0"
-date-released: "2026-11-28"
-doi: 10.5281/zenodo.24626874
+title: "Men and women aged 30 to 39 (35 to 54 in Spain) who are single, never married, not married, living alone or not living in a couple, by local area: 25 tables from 25 national statistics offices"
+version: "3.0"
+date-released: "2026-12-15"
+doi: 10.5281/zenodo.25218555
 authors:
   - name: Sugarfar
     website: "https://sugarfar.com"

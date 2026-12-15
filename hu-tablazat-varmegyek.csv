@@ -1,0 +1,33 @@
+level,area,men_per_100_women_not_in_couple,men_not_in_couple_30_39,women_not_in_couple_30_39,pct_men_not_in_couple,pct_women_not_in_couple,men_per_100_women_not_in_couple_all_residents,men_per_100_women_all_30_39
+county,Tolna,151,6317,4183,48.3,34.8,152,109
+county,Vas,150,7583,5048,47.4,34.1,157,108
+county,Veszprém,148,10522,7103,49.3,36.2,150,109
+county,Jász-Nagykun-Szolnok,148,10723,7263,47.6,35.5,148,110
+county,Bács-Kiskun,147,14943,10178,47.7,35.1,150,108
+county,Győr-Moson-Sopron,147,13955,9520,43.3,30.9,149,105
+county,Fejér,146,13049,8913,46.6,34.0,154,107
+county,Békés,146,9320,6373,49.3,36.4,147,108
+county,Nógrád,145,5670,3901,51.2,38.4,148,109
+county,Zala,145,8339,5749,53.9,39.4,146,106
+county,Borsod-Abaúj-Zemplén,144,19451,13517,48.0,36.9,146,111
+county,Komárom-Esztergom,144,9630,6705,47.5,35.4,145,107
+county,Szabolcs-Szatmár-Bereg,143,15746,10995,45.7,34.3,145,107
+county,Hajdú-Bihar,142,15499,10892,45.4,34.2,143,107
+county,Csongrád-Csanád,142,12142,8552,48.6,36.5,146,107
+county,Somogy,138,8854,6399,51.6,39.6,138,106
+county,Heves,138,8357,6051,47.4,36.4,138,106
+county,Pest,136,36459,26841,42.0,30.7,138,99
+county,Baranya,131,10504,8038,49.2,39.1,132,104
+county,Budapest (főváros),115,67011,58333,53.7,47.1,117,101
+nuts1_region,Közép-Magyarország,121,103470,85174,48.9,40.3,124,100
+nuts2_region,Budapest (régió),115,67011,58333,53.7,47.1,117,101
+nuts2_region,Pest (régió),136,36459,26841,42.0,30.7,138,99
+nuts1_region,Dunántúl,144,88753,61658,48.0,35.5,147,107
+nuts2_region,Közép-Dunántúl,146,33201,22721,47.7,35.1,150,108
+nuts2_region,Nyugat-Dunántúl,147,29877,20317,46.9,33.8,150,106
+nuts2_region,Dél-Dunántúl,138,25675,18620,49.8,38.2,138,106
+nuts1_region,Alföld és Észak,144,111851,77722,47.5,35.7,146,108
+nuts2_region,Észak-Magyarország,143,33478,23469,48.4,37.0,144,109
+nuts2_region,Észak-Alföld,144,41968,29150,46.0,34.5,145,108
+nuts2_region,Dél-Alföld,145,36405,25103,48.4,35.9,148,108
+country,Magyarország,135,304074,224554,48.1,37.3,138,105

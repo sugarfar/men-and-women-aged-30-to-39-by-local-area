@@ -1,0 +1,336 @@
+level,area,men_per_100_women_not_in_couple,ratio_flag,men_not_in_couple_30_39,women_not_in_couple_30_39,men_per_100_women_all_30_39,subregion
+municipality,Odemira,244,,1302,533,181,Alentejo Litoral
+municipality,Grândola,234,,471,201,132,Alentejo Litoral
+municipality,Azambuja,229,,720,314,133,Lezíria do Tejo
+municipality,Arraiolos,224,*,150,67,113,Alentejo Central
+municipality,Proença-a-Nova,216,*,179,83,133,Beira Baixa
+municipality,Nisa,206,*,111,54,124,Alto Alentejo
+municipality,Ferreira do Alentejo,204,,241,118,146,Baixo Alentejo
+municipality,Aljustrel,200,,208,104,117,Baixo Alentejo
+municipality,Pinhel,197,*,132,67,107,Beiras e Serra da Estrela
+municipality,Vila Franca do Campo,190,,307,162,104,Região Autónoma dos Açores
+municipality,Penamacor,188,*,94,50,120,Beira Baixa
+municipality,Penela,187,*,133,71,115,Região de Coimbra
+municipality,Serpa,183,,286,156,110,Baixo Alentejo
+municipality,Alandroal,182,*,122,67,109,Alentejo Central
+municipality,Paredes de Coura,180,,196,109,106,Alto Minho
+municipality,Viana do Alentejo,180,*,124,69,111,Alentejo Central
+municipality,Vila Viçosa,174,,183,105,111,Alentejo Central
+municipality,Mação,172,*,131,76,118,Médio Tejo
+municipality,Miranda do Corvo,171,,267,156,106,Região de Coimbra
+municipality,Sernancelhe,171,*,111,65,107,Douro
+municipality,Castro Marim,169,*,144,85,109,Algarve
+municipality,Vidigueira,169,*,125,74,109,Baixo Alentejo
+municipality,Vila Nova de Cerveira,168,,183,109,110,Alto Minho
+municipality,Nordeste,167,*,92,55,97,Região Autónoma dos Açores
+municipality,Almodôvar,167,*,135,81,105,Baixo Alentejo
+municipality,Mêda,167,*,85,51,111,Beiras e Serra da Estrela
+municipality,Mértola,167,*,140,84,108,Baixo Alentejo
+municipality,Fundão,164,,558,340,104,Beiras e Serra da Estrela
+municipality,São Roque do Pico,163,*,96,59,103,Região Autónoma dos Açores
+municipality,Velas,163,*,117,72,104,Região Autónoma dos Açores
+municipality,Mortágua,162,,193,119,113,Região de Coimbra
+municipality,Moura,162,,256,158,103,Baixo Alentejo
+municipality,São João da Pesqueira,161,*,142,88,102,Douro
+municipality,Sabugal,160,,215,134,109,Beiras e Serra da Estrela
+municipality,Castro Daire,158,,250,158,100,Viseu Dão Lafões
+municipality,Santana,158,,185,117,120,Região Autónoma da Madeira
+municipality,Carrazeda de Ansiães,157,*,121,77,105,Douro
+municipality,Ourique,157,*,102,65,111,Baixo Alentejo
+municipality,Trancoso,157,*,149,95,103,Beiras e Serra da Estrela
+municipality,Lajes do Pico,157,*,94,60,97,Região Autónoma dos Açores
+municipality,Melgaço,156,*,131,84,100,Alto Minho
+municipality,Machico,155,,552,355,106,Região Autónoma da Madeira
+municipality,Portel,155,*,132,85,104,Alentejo Central
+municipality,Celorico da Beira,155,*,121,78,101,Beiras e Serra da Estrela
+municipality,Ponta do Sol,155,,218,141,103,Região Autónoma da Madeira
+municipality,Idanha-a-Nova,154,*,151,98,106,Beira Baixa
+municipality,Cinfães,154,,345,224,101,Tâmega e Sousa
+municipality,Vila Nova de Paiva,154,*,83,54,92,Viseu Dão Lafões
+municipality,Oleiros,152,*,93,61,105,Beira Baixa
+municipality,Vila Nova de Foz Côa,152,*,114,75,109,Douro
+municipality,Cuba,152,*,88,58,104,Baixo Alentejo
+municipality,Figueiró dos Vinhos,152,*,94,62,94,Região de Leiria
+municipality,Armamar,152,*,97,64,100,Douro
+municipality,Rio Maior,150,,461,307,112,Lezíria do Tejo
+municipality,Calheta (R.A.A.),150,*,87,58,104,Região Autónoma dos Açores
+municipality,Ponte de Sor,150,,333,222,107,Alto Alentejo
+municipality,Vimioso,150,*,84,56,108,Terras de Trás-os-Montes
+municipality,Alpiarça,149,*,137,92,103,Lezíria do Tejo
+municipality,Almeida,149,*,113,76,99,Beiras e Serra da Estrela
+municipality,Sever do Vouga,148,,212,143,101,Região de Aveiro
+municipality,Alijó,148,,243,164,99,Douro
+municipality,Vila da Praia da Vitória,148,,477,323,104,Região Autónoma dos Açores
+municipality,Aljezur,148,,158,107,110,Algarve
+municipality,Mogadouro,148,,180,122,105,Terras de Trás-os-Montes
+municipality,Paços de Ferreira,147,,1370,930,102,Tâmega e Sousa
+municipality,Alcácer do Sal,147,,225,153,100,Alentejo Litoral
+municipality,Porto Santo,147,,157,107,105,Região Autónoma da Madeira
+municipality,Beja,147,,761,519,108,Baixo Alentejo
+municipality,Castro Verde,146,*,123,84,108,Baixo Alentejo
+municipality,Mora,146,*,76,52,94,Alentejo Central
+municipality,Porto Moniz,146,*,76,52,112,Região Autónoma da Madeira
+municipality,Chamusca,146,,184,126,103,Lezíria do Tejo
+municipality,Montalegre,145,,202,139,104,Alto Tâmega e Barroso
+municipality,Tábua,145,,186,128,97,Região de Coimbra
+municipality,Mangualde,145,,328,226,98,Viseu Dão Lafões
+municipality,Vila Nova da Barquinha,145,*,123,85,100,Médio Tejo
+municipality,Albergaria-a-Velha,144,,512,355,100,Região de Aveiro
+municipality,Gouveia,144,,222,154,101,Beiras e Serra da Estrela
+municipality,Sines,144,,343,238,106,Alentejo Litoral
+municipality,São Pedro do Sul,143,,284,198,97,Viseu Dão Lafões
+municipality,Ribeira Grande,143,,751,525,101,Região Autónoma dos Açores
+municipality,Arganil,143,,193,135,100,Região de Coimbra
+municipality,Arouca,143,,416,291,95,Área Metropolitana do Porto
+municipality,Oliveira do Hospital,143,,344,241,96,Região de Coimbra
+municipality,Soure,142,,284,200,105,Região de Coimbra
+municipality,Vendas Novas,142,,200,141,108,Alentejo Central
+municipality,Mira,142,,278,196,101,Região de Coimbra
+municipality,Vinhais,142,,153,108,99,Terras de Trás-os-Montes
+municipality,Santa Marta de Penaguião,141,*,99,70,98,Douro
+municipality,Reguengos de Monsaraz,141,,183,130,99,Alentejo Central
+municipality,Alfândega da Fé,140,*,87,62,96,Terras de Trás-os-Montes
+municipality,Miranda do Douro,140,*,115,82,99,Terras de Trás-os-Montes
+municipality,Mondim de Basto,140,,144,103,91,Ave
+municipality,Alvaiázere,140,*,120,86,104,Região de Leiria
+municipality,Castelo de Paiva,139,,286,206,98,Tâmega e Sousa
+municipality,Santiago do Cacém,139,,587,423,102,Alentejo Litoral
+municipality,Celorico de Basto,138,,375,271,94,Tâmega e Sousa
+municipality,Vizela,138,,561,407,97,Ave
+municipality,Estremoz,138,,248,180,100,Alentejo Central
+municipality,Porto de Mós,138,,471,342,99,Região de Leiria
+municipality,Terras de Bouro,138,,150,109,93,Cávado
+municipality,Montemor-o-Novo,137,,328,239,100,Alentejo Central
+municipality,Ferreira do Zêzere,137,*,134,98,94,Médio Tejo
+municipality,Óbidos,137,,250,183,102,Oeste
+municipality,Figueira de Castelo Rodrigo,136,*,83,61,94,Beiras e Serra da Estrela
+municipality,Oliveira de Frades,136,,193,142,101,Viseu Dão Lafões
+municipality,Calheta (R.A.M.),136,,293,216,95,Região Autónoma da Madeira
+municipality,Alcobaça,135,,1231,909,103,Oeste
+municipality,Anadia,135,,586,433,102,Região de Aveiro
+municipality,Abrantes,135,,641,474,97,Médio Tejo
+municipality,Tavira,135,,596,441,105,Algarve
+municipality,Vouzela,135,,204,151,94,Viseu Dão Lafões
+municipality,Redondo,135,,135,100,103,Alentejo Central
+municipality,Salvaterra de Magos,135,,417,309,97,Lezíria do Tejo
+municipality,Belmonte,135,*,112,83,97,Beiras e Serra da Estrela
+municipality,Baião,135,,314,233,94,Tâmega e Sousa
+municipality,Alcanena,135,,276,205,100,Médio Tejo
+municipality,Ribeira de Pena,135,*,109,81,92,Alto Tâmega e Barroso
+municipality,Estarreja,134,,523,391,105,Região de Aveiro
+municipality,Boticas,133,*,104,78,86,Alto Tâmega e Barroso
+municipality,Monchique,133,*,116,87,92,Algarve
+municipality,Covilhã,133,,993,746,102,Beiras e Serra da Estrela
+municipality,Arcos de Valdevez,133,,403,303,99,Alto Minho
+municipality,Tomar,133,,735,553,99,Médio Tejo
+municipality,Cartaxo,132,,488,370,103,Lezíria do Tejo
+municipality,Golegã,132,*,112,85,102,Lezíria do Tejo
+municipality,Torre de Moncorvo,132,,133,101,96,Douro
+municipality,Tondela,132,,503,382,100,Viseu Dão Lafões
+municipality,Câmara de Lobos,132,,943,717,99,Região Autónoma da Madeira
+municipality,Sátão,132,,192,146,103,Viseu Dão Lafões
+municipality,Seia,131,,418,318,97,Beiras e Serra da Estrela
+municipality,Santo Tirso,131,,1397,1063,100,Área Metropolitana do Porto
+municipality,Borba,131,*,109,83,88,Alentejo Central
+municipality,Águeda,131,,964,735,101,Região de Aveiro
+municipality,Ansião,131,,219,167,97,Região de Leiria
+municipality,Cabeceiras de Basto,131,,338,258,94,Ave
+municipality,Vale de Cambra,131,,434,332,98,Área Metropolitana do Porto
+municipality,Carregal do Sal,130,,155,119,98,Viseu Dão Lafões
+municipality,Ponte de Lima,130,,830,639,98,Alto Minho
+municipality,Angra do Heroísmo,129,,971,750,100,Região Autónoma dos Açores
+municipality,Oliveira de Azeméis,129,,1376,1063,97,Área Metropolitana do Porto
+municipality,Nelas,129,,207,160,95,Viseu Dão Lafões
+municipality,Nazaré,129,,343,266,99,Oeste
+municipality,Marco de Canaveses,128,,975,759,93,Tâmega e Sousa
+municipality,Lamego,128,,499,389,96,Douro
+municipality,Penalva do Castelo,128,*,96,75,82,Viseu Dão Lafões
+municipality,Pombal,128,,944,740,96,Região de Leiria
+municipality,Almeirim,128,,463,363,101,Lezíria do Tejo
+municipality,Vila Nova de Famalicão,127,,2756,2163,98,Ave
+municipality,Ourém,127,,939,737,97,Médio Tejo
+municipality,Silves,127,,829,651,101,Algarve
+municipality,Lagoa (R.A.A.),127,,347,273,96,Região Autónoma dos Açores
+municipality,Torres Vedras,127,,1818,1434,102,Oeste
+municipality,Cadaval,127,,232,183,97,Oeste
+municipality,Resende,127,,199,157,94,Tâmega e Sousa
+municipality,Guimarães,126,,3548,2805,98,Ave
+municipality,Mirandela,126,,397,314,96,Terras de Trás-os-Montes
+municipality,Portalegre,126,,424,336,99,Alto Alentejo
+municipality,Murtosa,126,,188,149,95,Região de Aveiro
+municipality,Valpaços,126,,230,183,94,Alto Tâmega e Barroso
+municipality,Torres Novas,125,,687,548,99,Médio Tejo
+municipality,Vila Pouca de Aguiar,125,,203,162,97,Alto Tâmega e Barroso
+municipality,Barcelos,125,,2489,1995,96,Cávado
+municipality,Horta,125,,299,240,94,Região Autónoma dos Açores
+municipality,Santa Comba Dão,124,,178,143,99,Viseu Dão Lafões
+municipality,Povoação,124,,149,120,97,Região Autónoma dos Açores
+municipality,Ponta Delgada,124,,1916,1545,98,Região Autónoma dos Açores
+municipality,Amarante,124,,1023,826,93,Tâmega e Sousa
+municipality,Montemor-o-Velho,123,,477,387,92,Região de Coimbra
+municipality,Santa Maria da Feira,123,,2847,2315,96,Área Metropolitana do Porto
+municipality,Avis,123,*,75,61,95,Alto Alentejo
+municipality,Sousel,123,*,76,62,92,Alto Alentejo
+municipality,Palmela,123,,1417,1156,97,Península de Setúbal
+municipality,Penacova,122,,213,174,94,Região de Coimbra
+municipality,Figueira da Foz,122,,1125,920,97,Região de Coimbra
+municipality,Mealhada,122,,370,303,96,Região de Coimbra
+municipality,Coruche,122,,274,225,98,Lezíria do Tejo
+municipality,Olhão,122,,1074,882,98,Algarve
+municipality,Benavente,122,,551,453,101,Lezíria do Tejo
+municipality,Marinha Grande,121,,783,645,99,Região de Leiria
+municipality,Felgueiras,121,,1146,945,96,Tâmega e Sousa
+municipality,Ribeira Brava,121,,286,236,95,Região Autónoma da Madeira
+municipality,Peniche,121,,527,435,99,Oeste
+municipality,Alenquer,121,,894,739,96,Oeste
+municipality,Bragança,121,,756,625,97,Terras de Trás-os-Montes
+municipality,Madalena,121,,128,106,93,Região Autónoma dos Açores
+municipality,Guarda,121,,799,662,96,Beiras e Serra da Estrela
+municipality,Sabrosa,121,*,105,87,95,Douro
+municipality,São Vicente,121,*,111,92,99,Região Autónoma da Madeira
+municipality,Murça,121,*,82,68,92,Douro
+municipality,Castelo Branco,120,,994,827,95,Beira Baixa
+municipality,Montijo,120,,1292,1076,98,Península de Setúbal
+municipality,Trofa,120,,841,701,97,Área Metropolitana do Porto
+municipality,Lagoa,120,,533,445,97,Algarve
+municipality,Leiria,120,,2866,2395,97,Região de Leiria
+municipality,Pedrógão Grande,120,*,61,51,96,Região de Leiria
+municipality,Paredes,119,,1730,1450,95,Área Metropolitana do Porto
+municipality,Aveiro,119,,2044,1714,99,Região de Aveiro
+municipality,Ovar,119,,1119,940,96,Região de Aveiro
+municipality,Vila Verde,119,,951,799,95,Cávado
+municipality,Vila Flor,119,*,89,75,92,Terras de Trás-os-Montes
+municipality,Lousada,118,,897,757,93,Tâmega e Sousa
+municipality,Bombarral,118,,250,211,98,Oeste
+municipality,Monção,118,,367,310,95,Alto Minho
+municipality,Batalha,118,,304,257,95,Região de Leiria
+municipality,São João da Madeira,118,,547,463,97,Área Metropolitana do Porto
+municipality,Tabuaço,118,*,86,73,99,Douro
+municipality,Santarém,118,,1171,996,96,Lezíria do Tejo
+municipality,Vagos,118,,470,400,94,Região de Aveiro
+municipality,Vila do Porto,117,,122,104,91,Região Autónoma dos Açores
+municipality,Chaves,117,,730,624,93,Alto Tâmega e Barroso
+municipality,Caldas da Rainha,117,,1056,903,95,Oeste
+municipality,Espinho,117,,670,573,97,Área Metropolitana do Porto
+municipality,Cantanhede,117,,619,531,93,Região de Coimbra
+municipality,Fafe,116,,1022,878,95,Ave
+municipality,Sardoal,116,*,65,56,92,Médio Tejo
+municipality,Vila Nova de Poiares,116,,116,100,96,Região de Coimbra
+municipality,Viana do Castelo,116,,1709,1475,94,Alto Minho
+municipality,Alcochete,116,,356,308,91,Península de Setúbal
+municipality,Caminha,116,,319,276,95,Alto Minho
+municipality,Vila do Conde,115,,1628,1414,94,Área Metropolitana do Porto
+municipality,Santa Cruz da Graciosa,115,*,77,67,94,Região Autónoma dos Açores
+municipality,Amares,115,,386,336,96,Cávado
+municipality,Penafiel,115,,1353,1178,93,Tâmega e Sousa
+municipality,Arruda dos Vinhos,115,,229,200,89,Oeste
+municipality,Peso da Régua,114,,255,223,95,Douro
+municipality,Santa Cruz,114,,1053,924,92,Região Autónoma da Madeira
+municipality,Oliveira do Bairro,114,,408,359,92,Região de Aveiro
+municipality,Albufeira,113,,1162,1025,97,Algarve
+municipality,Moimenta da Beira,113,,146,129,90,Douro
+municipality,Macedo de Cavaleiros,113,,284,251,91,Terras de Trás-os-Montes
+municipality,Sesimbra,113,,1029,912,94,Península de Setúbal
+municipality,Évora,113,,1178,1047,99,Alentejo Central
+municipality,Sertã,112,,228,203,92,Beira Baixa
+municipality,Funchal,112,,2965,2653,95,Região Autónoma da Madeira
+municipality,Loulé,111,,1660,1502,94,Algarve
+municipality,Póvoa de Lanhoso,110,,412,374,91,Ave
+municipality,Lourinhã,110,,512,465,95,Oeste
+municipality,Aguiar da Beira,110,*,77,70,90,Viseu Dão Lafões
+municipality,Elvas,109,,408,375,92,Alto Alentejo
+municipality,Maia,108,,2851,2628,94,Área Metropolitana do Porto
+municipality,Braga,108,,4587,4234,94,Cávado
+municipality,Esposende,108,,741,684,91,Cávado
+municipality,Ílhavo,108,,830,767,92,Região de Aveiro
+municipality,Lagos,108,,728,674,94,Algarve
+municipality,Lisboa,108,,17551,16251,102,Grande Lisboa
+municipality,Póvoa de Varzim,107,,1253,1166,91,Área Metropolitana do Porto
+municipality,Vila Real de Santo António,107,,391,364,97,Algarve
+municipality,Matosinhos,107,,4211,3925,95,Área Metropolitana do Porto
+municipality,Lousã,107,,276,258,93,Região de Coimbra
+municipality,Vieira do Minho,107,,247,231,84,Ave
+municipality,São Brás de Alportel,107,,222,208,96,Algarve
+municipality,Mafra,106,,1597,1507,90,Grande Lisboa
+municipality,Condeixa-a-Nova,105,,272,259,89,Região de Coimbra
+municipality,Portimão,105,,1446,1380,95,Algarve
+municipality,Vila Nova de Gaia,105,,6643,6356,93,Área Metropolitana do Porto
+municipality,Coimbra,104,,3217,3085,93,Região de Coimbra
+municipality,Gondomar,104,,3505,3364,94,Área Metropolitana do Porto
+municipality,Barreiro,104,,1816,1747,97,Península de Setúbal
+municipality,Campo Maior,104,,161,155,88,Alto Alentejo
+municipality,Faro,104,,1725,1662,94,Algarve
+municipality,Tarouca,104,,113,109,86,Douro
+municipality,Porto,103,,7043,6811,97,Área Metropolitana do Porto
+municipality,Valongo,103,,1977,1917,94,Área Metropolitana do Porto
+municipality,Ponte da Barca,103,,201,195,94,Alto Minho
+municipality,Setúbal,102,,2543,2495,92,Península de Setúbal
+municipality,Entroncamento,102,,369,363,95,Médio Tejo
+municipality,Oeiras,101,,3970,3914,93,Grande Lisboa
+municipality,Viseu,101,,1827,1805,90,Viseu Dão Lafões
+municipality,Sobral de Monte Agraço,101,,175,174,93,Oeste
+municipality,Moita,100,,1509,1506,93,Península de Setúbal
+municipality,Vila Real,100,,934,933,87,Douro
+municipality,Cascais,100,,4361,4359,90,Grande Lisboa
+municipality,Vila Franca de Xira,100,,2909,2910,93,Grande Lisboa
+municipality,Valença,100,,261,262,92,Alto Minho
+municipality,Almada,99,,4186,4227,93,Península de Setúbal
+municipality,Loures,99,,4850,4908,93,Grande Lisboa
+municipality,Mesão Frio,98,*,59,60,87,Douro
+municipality,Sintra,98,,9289,9494,92,Grande Lisboa
+municipality,Vila do Bispo,98,,130,133,89,Algarve
+municipality,Odivelas,96,,3632,3777,93,Grande Lisboa
+municipality,Seixal,95,,3604,3796,90,Península de Setúbal
+municipality,Amadora,93,,4730,5108,93,Grande Lisboa
+municipality,Monforte,79,*,42,53,77,Alto Alentejo
+municipality,Alcoutim,,,35,27,,Algarve
+municipality,Alter do Chão,,,51,36,,Alto Alentejo
+municipality,Alvito,,,50,37,,Baixo Alentejo
+municipality,Arronches,,,58,43,,Alto Alentejo
+municipality,Barrancos,,,28,20,,Baixo Alentejo
+municipality,Castanheira de Pêra,,,41,34,,Região de Leiria
+municipality,Castelo de Vide,,,56,47,,Alto Alentejo
+municipality,Constância,,,60,47,,Médio Tejo
+municipality,Corvo,,,11,7,,Região Autónoma dos Açores
+municipality,Crato,,,43,33,,Alto Alentejo
+municipality,Fornos de Algodres,,,88,44,,Beiras e Serra da Estrela
+municipality,Freixo de Espada à Cinta,,,56,40,,Douro
+municipality,Fronteira,,,54,45,,Alto Alentejo
+municipality,Gavião,,,48,33,,Alto Alentejo
+municipality,Góis,,,68,41,,Região de Coimbra
+municipality,Lajes das Flores,,,36,29,,Região Autónoma dos Açores
+municipality,Manteigas,,,52,30,,Beiras e Serra da Estrela
+municipality,Marvão,,,56,43,,Alto Alentejo
+municipality,Mourão,,,46,23,,Alentejo Central
+municipality,Pampilhosa da Serra,,,62,42,,Região de Coimbra
+municipality,Penedono,,,37,36,,Douro
+municipality,Santa Cruz das Flores,,,59,35,,Região Autónoma dos Açores
+municipality,Vila de Rei,,,75,43,,Beira Baixa
+municipality,Vila Velha de Ródão,,,54,39,,Beira Baixa
+subregion,Alentejo Litoral,189,,2928,1548,131,
+subregion,Baixo Alentejo,163,,2543,1558,110,
+subregion,Beiras e Serra da Estrela,141,,4140,2939,101,
+subregion,Lezíria do Tejo,137,,4978,3640,103,
+subregion,Alentejo Central,135,,3214,2388,101,
+subregion,Região Autónoma dos Açores,134,,6136,4590,99,
+subregion,Beira Baixa,133,,1868,1404,100,
+subregion,Médio Tejo,128,,4160,3242,98,
+subregion,Tâmega e Sousa,128,,8283,6486,95,
+subregion,Terras de Trás-os-Montes,127,,2145,1695,97,
+subregion,Ave,125,,9028,7219,97,
+subregion,Alto Alentejo,125,,1996,1598,97,
+subregion,Alto Tâmega e Barroso,125,,1578,1267,94,
+subregion,Região de Leiria,124,,5903,4779,97,
+subregion,Oeste,123,,7517,6102,98,
+subregion,Região de Aveiro,123,,7856,6386,98,
+subregion,Alto Minho,122,,4600,3762,96,
+subregion,Região Autónoma da Madeira,122,,6839,5610,97,
+subregion,Douro,120,,3432,2851,94,
+subregion,Viseu Dão Lafões,120,,4577,3829,94,
+subregion,Região de Coimbra,118,,8693,7346,96,
+subregion,Cávado,114,,9304,8157,95,
+subregion,Algarve,113,,10949,9673,97,
+subregion,Área Metropolitana do Porto,110,,39369,35832,95,
+subregion,Península de Setúbal,103,,17752,17223,93,
+subregion,Grande Lisboa,101,,52889,52228,95,
+country,Portugal,114,,232677,203352,96,

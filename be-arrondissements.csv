@@ -1,0 +1,59 @@
+level,area_nl,area_fr,men_per_100_women_not_in_couple,men_not_in_couple_30_39,women_not_in_couple_30_39,pct_men_not_in_couple,pct_women_not_in_couple,men_per_100_women_all_30_39,province_nl,province_fr,region_nl,region_fr
+arrondissement,Roeselare,Roulers (Roeselare),174,3146,1803,30.7,19.1,109,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Diksmuide,Dixmude (Diksmuide),166,921,554,27.1,17.6,108,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Ieper,Ypres (Ieper),158,1861,1177,29.0,19.1,104,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Tielt,Tielt,156,1601,1024,27.2,18.0,104,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Veurne,Furnes (Veurne),156,1078,692,39.5,27.5,108,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Aarlen (Arlon),Arlon,155,1689,1089,37.6,26.0,107,Luxemburg,Luxembourg,Waals Gewest,Région wallonne
+arrondissement,Bastenaken (Bastogne),Bastogne,151,1027,678,30.7,20.9,103,Luxemburg,Luxembourg,Waals Gewest,Région wallonne
+arrondissement,Maaseik,Maaseik,150,4892,3266,31.6,21.2,101,Limburg,Limbourg,Vlaams Gewest,Région flamande
+arrondissement,Eeklo,Eeklo,149,1628,1089,31.3,21.8,104,Oost-Vlaanderen,Flandre-Orientale,Vlaams Gewest,Région flamande
+arrondissement,Oudenaarde,Audenarde (Oudenaarde),149,2244,1503,30.6,20.2,99,Oost-Vlaanderen,Flandre-Orientale,Vlaams Gewest,Région flamande
+arrondissement,Brugge,Bruges (Brugge),148,5236,3548,32.9,23.0,103,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Oostende,Ostende (Oostende),148,3196,2166,37.4,26.5,105,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Tongeren,Tongres (Tongeren),147,4252,2886,33.9,23.1,101,Limburg,Limbourg,Vlaams Gewest,Région flamande
+arrondissement,Verviers (Duitstalige Gemeenschap),Verviers (Communauté germanophone),146,1530,1051,32.7,22.7,101,Luik,Liège,Waals Gewest,Région wallonne
+arrondissement,Kortrijk,Courtrai (Kortrijk),144,5451,3791,29.6,21.0,102,West-Vlaanderen,Flandre-Occidentale,Vlaams Gewest,Région flamande
+arrondissement,Gent,Gand (Gent),138,13328,9648,33.5,25.0,103,Oost-Vlaanderen,Flandre-Orientale,Vlaams Gewest,Région flamande
+arrondissement,Leuven,Louvain (Leuven),137,10418,7577,32.4,23.6,100,Vlaams-Brabant,Brabant flamand,Vlaams Gewest,Région flamande
+arrondissement,Turnhout,Turnhout,135,8496,6304,29.6,21.7,99,Antwerpen,Anvers,Vlaams Gewest,Région flamande
+arrondissement,Aat (Ath),Ath,134,2571,1915,33.2,24.8,100,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,Hasselt,Hasselt,134,8540,6362,32.4,23.8,99,Limburg,Limbourg,Vlaams Gewest,Région flamande
+arrondissement,Dinant,Dinant,134,2403,1795,34.2,26.1,102,Namen,Namur,Waals Gewest,Région wallonne
+arrondissement,Antwerpen,Anvers (Antwerpen),134,25971,19428,36.1,27.1,101,Antwerpen,Anvers,Vlaams Gewest,Région flamande
+arrondissement,Thuin,Thuin,132,2008,1518,36.0,27.5,101,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,Doornik-Moeskroen (Tournai-Mouscron),Tournai-Mouscron,132,4964,3762,35.6,27.5,102,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,Sint-Niklaas,Saint-Nicolas (Sint-Niklaas),132,4705,3573,29.7,22.3,99,Oost-Vlaanderen,Flandre-Orientale,Vlaams Gewest,Région flamande
+arrondissement,Virton,Virton,130,1107,850,31.9,24.7,101,Luxemburg,Luxembourg,Waals Gewest,Région wallonne
+arrondissement,Mechelen,Malines (Mechelen),130,6650,5119,30.3,22.8,98,Antwerpen,Anvers,Vlaams Gewest,Région flamande
+arrondissement,Aalst,Alost (Aalst),130,5704,4392,31.9,23.8,97,Oost-Vlaanderen,Flandre-Orientale,Vlaams Gewest,Région flamande
+arrondissement,Neufchâteau,Neufchâteau,129,1258,976,30.2,23.7,101,Luxemburg,Luxembourg,Waals Gewest,Région wallonne
+arrondissement,Marche-en-Famenne,Marche-en-Famenne,129,1204,936,34.2,26.7,100,Luxemburg,Luxembourg,Waals Gewest,Région wallonne
+arrondissement,Verviers (Franstalige gemeenten),Verviers (communes francophones),128,4651,3624,35.9,28.1,100,Luik,Liège,Waals Gewest,Région wallonne
+arrondissement,Dendermonde,Termonde (Dendermonde),128,3533,2764,28.5,21.7,97,Oost-Vlaanderen,Flandre-Orientale,Vlaams Gewest,Région flamande
+arrondissement,Nijvel (Nivelles),Nivelles,127,8213,6467,34.2,26.0,97,Waals-Brabant,Brabant wallon,Waals Gewest,Région wallonne
+arrondissement,Hoei (Huy),Huy,126,2480,1964,33.4,26.3,99,Luik,Liège,Waals Gewest,Région wallonne
+arrondissement,Namen (Namur),Namur,125,7598,6073,36.3,28.8,100,Namen,Namur,Waals Gewest,Région wallonne
+arrondissement,Philippeville,Philippeville,125,1426,1141,35.6,28.5,100,Namen,Namur,Waals Gewest,Région wallonne
+arrondissement,Borgworm (Waremme),Waremme,123,1616,1312,32.1,25.1,96,Luik,Liège,Waals Gewest,Région wallonne
+arrondissement,Halle-Vilvoorde,Hal-Vilvorde (Halle-Vilvoorde),122,11048,9058,29.2,22.4,94,Vlaams-Brabant,Brabant flamand,Vlaams Gewest,Région flamande
+arrondissement,Bergen (Mons),Mons,122,7233,5936,42.8,35.4,101,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,La Louvière,La Louvière,122,3552,2919,39.6,32.8,101,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,Zinnik (Soignies),Soignies,121,2227,1835,34.3,27.6,97,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,Luik (Liège),Liège,119,17898,15090,43.4,36.0,98,Luik,Liège,Waals Gewest,Région wallonne
+arrondissement,Charleroi,Charleroi,118,10760,9092,42.7,35.5,98,Henegouwen,Hainaut,Waals Gewest,Région wallonne
+arrondissement,Brussel-Hoofdstad,Bruxelles-Capitale,118,48479,41208,48.7,40.8,99,,,Brussels Hoofdstedelijk Gewest,Région de Bruxelles-Capitale
+region,Vlaams Gewest,Région flamande,137,133899,97724,32.1,23.4,100,,,,
+region,Waals Gewest,Région wallonne,125,87415,70023,37.8,30.1,100,,,,
+region,Brussels Hoofdstedelijk Gewest,Région de Bruxelles-Capitale,118,48479,41208,48.7,40.8,99,,,,
+province,West-Vlaanderen,Flandre-Occidentale (West-Vlaanderen),152,22490,14755,31.4,21.5,104,,,,
+province,Limburg,Limbourg (Limburg),141,17684,12514,32.5,22.9,100,,,,
+province,Luxemburg (Luxembourg),Luxembourg,139,6285,4529,33.1,24.5,103,,,,
+province,Oost-Vlaanderen,Flandre-Orientale (Oost-Vlaanderen),136,31142,22969,31.6,23.4,100,,,,
+province,Antwerpen,Anvers (Antwerpen),133,41117,30851,33.5,25.0,100,,,,
+province,Vlaams-Brabant,Brabant flamand (Vlaams-Brabant),129,21466,16635,30.6,22.9,97,,,,
+province,Waals-Brabant (Brabant wallon),Brabant wallon,127,8213,6467,34.2,26.0,97,,,,
+province,Namen (Namur),Namur,127,11427,9009,35.7,28.2,100,,,,
+province,Henegouwen (Hainaut),Hainaut,123,33315,26977,39.3,31.8,100,,,,
+province,Luik (Liège),Liège,122,28175,23041,39.5,31.9,99,,,,
+country,België,Belgique,129,269793,208955,36.1,27.8,100,,,,

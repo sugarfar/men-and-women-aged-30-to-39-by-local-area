@@ -1,0 +1,440 @@
+level,area,men_per_100_women_never_married,men_per_100_women_never_married_moe,men_never_married_30_39,women_never_married_30_39,pct_men_never_married,pct_women_never_married,residents_all_ages,pct_residents_in_group_quarters
+state,North Dakota,174,15,20887,12023,35.9,23.0,,
+state,Wyoming,173,17,13794,7993,33.5,21.1,,
+state,West Virginia,164,9,44176,26890,40.9,26.3,,
+state,South Dakota,155,11,22617,14585,36.6,26.0,,
+state,Idaho,153,10,40065,26140,31.0,20.9,,
+state,Alaska,153,11,24983,16359,41.3,30.3,,
+state,Montana,151,10,28974,19205,38.6,27.2,,
+state,Colorado,148,4,189182,128041,39.4,29.2,,
+state,Kentucky,146,5,109059,74658,36.7,25.6,,
+state,Utah,145,6,68915,47514,28.3,20.4,,
+state,Nebraska,144,7,43904,30421,33.3,24.3,,
+state,Washington,143,4,251447,176326,40.5,30.3,,
+state,Minnesota,141,4,159359,113098,39.9,29.6,,
+state,Kansas,140,6,64513,45971,32.8,24.2,,
+state,Oklahoma,140,5,94524,67379,34.2,24.9,,
+state,Arizona,140,3,223944,160273,44.1,33.6,,
+state,Iowa,140,6,73798,52819,35.9,26.5,,
+state,Nevada,139,5,109696,78661,46.3,34.8,,
+state,Oregon,138,4,135041,97561,43.2,32.6,,
+state,New Hampshire,138,8,38165,27632,41.3,31.6,,
+state,Wisconsin,137,4,158364,115567,41.2,31.3,,
+state,California,133,1,1434420,1081958,48.0,38.3,,
+state,Hawaii,130,6,47088,36100,46.3,37.7,,
+state,Rhode Island,130,9,37578,28837,48.6,38.9,,
+state,Texas,130,2,826006,634986,37.2,29.4,,
+state,New Mexico,129,6,71566,55266,50.0,40.5,,
+state,Michigan,129,3,279166,216098,43.0,33.7,,
+state,Vermont,128,8,17019,13266,42.5,32.8,,
+state,Maine,127,7,34059,26781,39.3,31.0,,
+state,Arkansas,126,6,67441,53340,34.3,26.9,,
+state,Indiana,126,4,159955,126536,35.7,28.4,,
+state,Ohio,126,3,319060,252697,41.2,33.0,,
+state,Florida,126,2,648387,514159,44.2,35.7,,
+state,Missouri,125,4,150822,120667,36.7,29.4,,
+state,Pennsylvania,125,2,379552,303695,44.1,35.7,,
+state,Virginia,125,3,237961,190995,39.5,31.9,,
+state,New Jersey,123,3,269842,219109,42.7,35.3,,
+state,Delaware,123,9,28206,23009,43.3,35.4,,
+state,Illinois,121,2,381556,315807,43.7,36.6,,
+state,Tennessee,119,3,173864,145556,36.8,30.2,,
+state,Connecticut,119,4,102514,86289,44.1,37.2,,
+state,North Carolina,118,3,279062,237210,39.7,32.9,,
+state,New York,117,2,683790,582474,49.4,42.2,,
+state,Massachusetts,116,3,221675,191019,45.4,39.0,,
+state,Alabama,113,4,118244,104510,37.6,31.3,,
+state,Maryland,111,3,187836,168738,44.2,38.6,,
+state,Georgia,111,3,301113,272226,40.9,35.3,,
+state,Mississippi,111,5,73014,66038,40.7,34.8,,
+state,South Carolina,110,4,131750,119315,39.5,34.1,,
+state,Louisiana,110,3,137032,124733,44.3,38.8,,
+state,District of Columbia,92,5,38073,41168,56.2,57.2,,
+metro_area,"San Jose-Sunnyvale-Santa Clara, CA",167,7,71953,43025,,,1969337,2.1
+metro_area,"Grand Rapids-Wyoming-Kentwood, MI",147,10,30652,20803,,,1162152,2.5
+metro_area,"Tucson, AZ",144,9,30570,21167,,,1060490,2.8
+metro_area,"Salt Lake City-Murray, UT",144,8,36568,25363,,,1275870,1.3
+metro_area,"Austin-Round Rock-San Marcos, TX",143,7,92918,65073,,,2426592,1.9
+metro_area,"Seattle-Tacoma-Bellevue, WA",143,5,149573,104825,,,4061920,1.8
+metro_area,"Denver-Aurora-Centennial, CO",142,5,111747,78655,,,3002721,1.1
+metro_area,"San Diego-Chula Vista-Carlsbad, CA",142,5,119030,84077,,,3288774,3.3
+metro_area,"Phoenix-Mesa-Chandler, AZ",137,4,159952,116735,,,5028754,1.8
+metro_area,"Portland-Vancouver-Hillsboro, OR-WA",137,5,90154,65966,,,2520987,1.8
+metro_area,"Minneapolis-St. Paul-Bloomington, MN-WI",136,5,112578,82537,,,3713668,1.8
+metro_area,"Oklahoma City, OK",136,8,36398,26836,,,1463267,2.3
+metro_area,"Urban Honolulu, HI",133,6,33067,24838,,,1001146,3.4
+metro_area,"Las Vegas-Henderson-North Las Vegas, NV",133,6,83055,62611,,,2329548,0.8
+metro_area,"Pittsburgh, PA",133,5,71889,54240,,,2439940,2.7
+metro_area,"San Antonio-New Braunfels, TX",132,7,80217,60585,,,2662733,1.7
+metro_area,"Riverside-San Bernardino-Ontario, CA",132,4,151939,114965,,,4675704,1.6
+metro_area,"Columbus, OH",130,6,66521,51172,,,2175788,2.3
+metro_area,"San Francisco-Oakland-Fremont, CA",130,3,180977,139328,,,4645029,2.0
+metro_area,"Tulsa, OK",129,6,24336,18834,,,1037534,1.6
+metro_area,"Sacramento-Roseville-Folsom, CA",129,5,74094,57520,,,2426388,1.7
+metro_area,"Hartford-West Hartford-East Hartford, CT",128,7,33685,26377,,,1153112,3.6
+metro_area,"Fresno, CA",126,7,38789,30703,,,1177665,2.2
+metro_area,"Cincinnati, OH-KY-IN",126,6,59085,46804,,,2270706,2.0
+metro_area,"Orlando-Kissimmee-Sanford, FL",126,7,89008,70742,,,2793746,1.8
+metro_area,"Los Angeles-Long Beach-Anaheim, CA",126,2,541051,431109,,,12974487,1.9
+metro_area,"Louisville/Jefferson County, KY-IN",125,8,37132,29648,,,1372558,1.8
+metro_area,"Providence-Warwick, RI-MA",123,6,56055,45525,,,1684071,3.5
+metro_area,"Miami-Fort Lauderdale-West Palm Beach, FL",123,3,203179,165185,,,6249291,1.4
+metro_area,"Houston-Pasadena-The Woodlands, TX",122,4,210132,171882,,,7442788,1.1
+metro_area,"Detroit-Warren-Dearborn, MI",121,3,134661,111490,,,4376828,1.0
+metro_area,"Kansas City, MO-KS",120,5,54989,45878,,,2218142,1.4
+metro_area,"Dallas-Fort Worth-Arlington, TX",119,3,207599,173862,,,7985590,1.2
+metro_area,"Raleigh-Cary, NC",119,8,38079,32086,,,1487302,1.7
+metro_area,"Nashville-Davidson--Murfreesboro--Franklin, TN",118,6,56264,47615,,,2079596,1.8
+metro_area,"New York-Newark-Jersey City, NY-NJ",118,2,683096,581129,,,19798537,2.1
+metro_area,"Tampa-St. Petersburg-Clearwater, FL",118,5,97562,83022,,,3304691,1.9
+metro_area,"Buffalo-Cheektowaga, NY",117,6,36030,30911,,,1161343,2.7
+metro_area,"Chicago-Naperville-Elgin, IL-IN",116,2,297394,255632,,,9371595,1.6
+metro_area,"Charlotte-Concord-Gastonia, NC-SC",116,5,77792,66887,,,2768407,1.3
+metro_area,"Boston-Cambridge-Newton, MA-NH",116,3,157702,136426,,,4953354,3.3
+metro_area,"Virginia Beach-Chesapeake-Norfolk, VA-NC",115,6,50066,43486,,,1787235,3.0
+metro_area,"Rochester, NY",115,6,32363,28132,,,1058413,4.1
+metro_area,"Jacksonville, FL",114,7,45196,39518,,,1683960,1.9
+metro_area,"Washington-Arlington-Alexandria, DC-VA-MD-WV",113,3,198425,174964,,,6318377,1.6
+metro_area,"Richmond, VA",113,6,42405,37523,,,1341248,2.7
+metro_area,"Indianapolis-Carmel-Greenwood, IN",113,6,52094,46105,,,2130055,1.6
+metro_area,"St. Louis, MO-IL",113,5,75763,67171,,,2810850,2.0
+metro_area,"Milwaukee-Waukesha, WI",111,5,47925,43188,,,1568938,1.7
+metro_area,"Cleveland, OH",109,4,63834,58828,,,2171526,2.1
+metro_area,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",108,3,197986,182782,,,6272014,2.6
+metro_area,"Birmingham, AL",107,7,28648,26759,,,1184613,2.5
+metro_area,"Atlanta-Sandy Springs-Roswell, GA",107,3,179598,168266,,,6256377,1.4
+metro_area,"Baltimore-Columbia-Towson, MD",105,4,87861,83361,,,2849436,2.2
+metro_area,"Memphis, TN-MS-AR",91,5,38579,42510,,,1341924,1.5
+metro_area,"Wildwood-The Villages, FL",386,138,3150,817,,,,5.5
+metro_area,"Hanford-Corcoran, CA",268,48,7262,2711,,,,8.9
+metro_area,"Walla Walla, WA",243,64,1994,821,,,,8.1
+metro_area,"State College, PA",221,45,5200,2349,,,,13.8
+metro_area,"Morgantown, WV",215,34,5222,2432,,,,7.2
+metro_area,"Punta Gorda, FL",212,42,4621,2176,,,,2.2
+metro_area,"Eau Claire, WI",210,36,5506,2626,,,,4.0
+metro_area,"Jefferson City, MO",209,39,3775,1806,,,,6.1
+metro_area,"Carson City, NV",207,63,1936,937,,,,5.0
+metro_area,"Columbus, IN",206,64,2241,1088,,,,1.3
+metro_area,"Beckley, WV",205,48,3141,1529,,,,4.1
+metro_area,"Pinehurst-Southern Pines, NC",204,64,1977,968,,,,1.1
+metro_area,"Ames, IA",197,40,2911,1474,,,,10.4
+metro_area,"Bismarck, ND",196,45,3742,1908,,,,3.4
+metro_area,"Grants Pass, OR",196,50,2026,1036,,,,1.6
+metro_area,"Grand Forks, ND-MN",194,38,2830,1457,,,,5.8
+metro_area,"Michigan City-La Porte, IN",194,34,3771,1944,,,,6.1
+metro_area,"Minot, ND",192,67,1846,963,,,,2.7
+metro_area,"Abilene, TX",190,38,4712,2482,,,,7.1
+metro_area,"Mansfield, OH",187,38,3621,1933,,,,5.4
+metro_area,"Cleveland, TN",183,50,2192,1198,,,,2.3
+metro_area,"Idaho Falls, ID",183,42,3193,1748,,,,1.1
+metro_area,"Bozeman, MT",181,34,4159,2292,,,,3.6
+metro_area,"Wheeling, WV-OH",181,30,3929,2167,,,,4.8
+metro_area,"Sheboygan, WI",180,33,3153,1748,,,,2.7
+metro_area,"Casper, WY",180,44,2448,1363,,,,1.7
+metro_area,"Wichita Falls, TX",179,36,4055,2270,,,,7.9
+metro_area,"Sierra Vista-Douglas, AZ",178,36,3369,1888,,,,4.6
+metro_area,"Terre Haute, IN",178,28,5105,2875,,,,6.0
+metro_area,"Logan, UT-ID",177,47,2223,1254,,,,2.9
+metro_area,"Lexington Park, MD",175,32,5018,2874,,,,1.5
+metro_area,"Lincoln, NE",174,23,8681,4992,,,,4.3
+metro_area,"Eagle Pass, TX",172,78,1133,657,,,,0.8
+metro_area,"San Angelo, TX",172,45,3445,2001,,,,4.2
+metro_area,"Helena, MT",170,41,2049,1202,,,,2.1
+metro_area,"Chambersburg, PA",170,38,4053,2387,,,,1.1
+metro_area,"Vineland, NJ",169,23,6542,3879,,,,5.9
+metro_area,"Yuma, AZ",169,31,5162,3061,,,,3.7
+metro_area,"Owensboro, KY",167,37,2377,1427,,,,2.3
+metro_area,"St. Joseph, MO-KS",166,30,3502,2114,,,,5.0
+metro_area,"Crestview-Fort Walton Beach-Destin, FL",165,24,7946,4811,,,,2.1
+metro_area,"Hagerstown-Martinsburg, MD-WV",163,19,10123,6194,,,,2.9
+metro_area,"Mankato, MN",163,31,2998,1840,,,,7.3
+metro_area,"Longview-Kelso, WA",162,35,3038,1872,,,,1.0
+metro_area,"Sioux Falls, SD-MN",161,21,7986,4960,,,,2.2
+metro_area,"Dalton, GA",161,40,3394,2108,,,,1.1
+metro_area,"Cape Girardeau, MO-IL",160,42,2047,1283,,,,4.0
+metro_area,"Manhattan, KS",159,36,2422,1521,,,,8.9
+metro_area,"Flagstaff, AZ",159,24,4849,3050,,,,9.1
+metro_area,"Elmira, NY",158,31,2335,1479,,,,4.4
+metro_area,"Jacksonville, NC",158,47,3568,2261,,,,10.4
+metro_area,"Gadsden, AL",157,38,2449,1556,,,,1.5
+metro_area,"Huntington-Ashland, WV-KY-OH",157,21,7710,4915,,,,2.4
+metro_area,"Gettysburg, PA",157,34,1903,1214,,,,4.2
+metro_area,"Wausau, WI",157,29,3564,2276,,,,1.2
+metro_area,"San Luis Obispo-Paso Robles, CA",156,21,7577,4851,,,,5.4
+metro_area,"Columbia, MO",156,24,5459,3498,,,,5.6
+metro_area,"Watertown-Fort Drum, NY",155,34,2495,1607,,,,4.2
+metro_area,"El Centro, CA",155,24,6407,4131,,,,4.0
+metro_area,"Winchester, VA-WV",155,30,3415,2204,,,,2.2
+metro_area,"Fairbanks-College, AK",155,39,2726,1761,,,,4.3
+metro_area,"Dubuque, IA",154,29,2606,1689,,,,4.2
+metro_area,"Lafayette-West Lafayette, IN",154,27,4078,2648,,,,7.4
+metro_area,"Boulder, CO",154,14,10391,6749,,,,4.1
+metro_area,"Reno, NV",153,13,18695,12182,,,,1.3
+metro_area,"Bowling Green, KY",153,28,4262,2782,,,,3.3
+metro_area,"Wenatchee-East Wenatchee, WA",153,32,2994,1957,,,,2.1
+metro_area,"La Crosse-Onalaska, WI-MN",153,24,4160,2722,,,,3.2
+metro_area,"Oshkosh-Neenah, WI",153,20,5015,3283,,,,3.9
+metro_area,"Bend, OR",153,23,7479,4904,,,,1.1
+metro_area,"Jackson, MI",152,21,5140,3380,,,,5.8
+metro_area,"Hickory-Lenoir-Morganton, NC",152,21,8722,5736,,,,2.1
+metro_area,"Greeley, CO",152,21,8278,5447,,,,1.5
+metro_area,"Morristown, TN",152,37,2239,1474,,,,1.8
+metro_area,"Duluth, MN-WI",152,15,7456,4914,,,,4.4
+metro_area,"Boise City, ID",152,15,19185,12662,,,,2.2
+metro_area,"Dover, DE",151,29,4388,2898,,,,2.3
+metro_area,"Bakersfield-Delano, CA",151,10,31283,20665,,,,2.8
+metro_area,"Bremerton-Silverdale-Port Orchard, WA",151,19,7686,5081,,,,2.6
+metro_area,"Fort Collins-Loveland, CO",151,19,10529,6969,,,,2.9
+metro_area,"Appleton, WI",151,21,5649,3739,,,,1.4
+metro_area,"Parkersburg-Vienna, WV",151,37,1896,1255,,,,1.2
+metro_area,"Elizabethtown, KY",151,35,3400,2255,,,,2.5
+metro_area,"Sebring, FL",151,45,1821,1209,,,,1.6
+metro_area,"Wilmington, NC",150,16,11843,7879,,,,1.8
+metro_area,"Twin Falls, ID",150,37,2363,1573,,,,1.4
+metro_area,"Kennewick-Richland, WA",150,19,8782,5851,,,,1.7
+metro_area,"Lima, OH",150,32,2249,1504,,,,3.1
+metro_area,"Fayetteville-Springdale-Rogers, AR",149,16,12952,8674,,,,2.0
+metro_area,"Bloomington, IL",149,23,4097,2747,,,,5.4
+metro_area,"Colorado Springs, CO",149,13,18797,12611,,,,2.9
+metro_area,"Salisbury, MD",149,25,4404,2963,,,,7.0
+metro_area,"Staunton-Stuarts Draft, VA",148,27,3591,2419,,,,3.7
+metro_area,"Oxnard-Thousand Oaks-Ventura, CA",148,9,26749,18060,,,,1.6
+metro_area,"Pensacola-Ferry Pass-Brent, FL",148,15,14866,10041,,,,4.5
+metro_area,"El Paso, TX",148,13,24436,16510,,,,1.7
+metro_area,"Lawrence, KS",148,30,3241,2194,,,,7.2
+metro_area,"Lewiston-Auburn, ME",148,29,2797,1894,,,,3.7
+metro_area,"Ann Arbor, MI",148,14,11179,7576,,,,5.2
+metro_area,"Farmington, NM",147,19,4748,3230,,,,1.2
+metro_area,"Green Bay, WI",147,17,8931,6082,,,,2.3
+metro_area,"Paducah, KY-IL",147,33,2345,1597,,,,1.7
+metro_area,"Iowa City, IA",147,26,4654,3174,,,,4.7
+metro_area,"Santa Cruz-Watsonville, CA",146,16,7770,5304,,,,5.6
+metro_area,"Coeur d'Alene, ID",146,32,3427,2348,,,,1.1
+metro_area,"Odessa, TX",146,38,3461,2373,,,,1.3
+metro_area,"Billings, MT",146,24,5048,3469,,,,2.0
+metro_area,"Lake Havasu City-Kingman, AZ",145,24,4845,3330,,,,1.9
+metro_area,"Bellingham, WA",145,21,6463,4448,,,,2.1
+metro_area,"Anchorage, AK",145,16,13251,9120,,,,2.5
+metro_area,"Grand Island, NE",144,41,1659,1150,,,,1.4
+metro_area,"Deltona-Daytona Beach-Ormond Beach, FL",144,14,17559,12173,,,,2.5
+metro_area,"Beaumont-Port Arthur, TX",144,16,11185,7794,,,,4.2
+metro_area,"Ogden, UT",143,16,12534,8738,,,,0.9
+metro_area,"Homosassa Springs, FL",143,37,3097,2162,,,,1.7
+metro_area,"Lawton, OK",143,22,3900,2723,,,,7.6
+metro_area,"Madison, WI",142,11,20223,14194,,,,2.6
+metro_area,"Corpus Christi, TX",142,16,13221,9301,,,,2.1
+metro_area,"Manchester-Nashua, NH",142,14,13809,9720,,,,2.0
+metro_area,"Fargo, ND-MN",142,19,7620,5374,,,,3.7
+metro_area,"Kingston, NY",142,19,6096,4303,,,,8.0
+metro_area,"Blacksburg-Christiansburg-Radford, VA",141,24,4298,3040,,,,8.4
+metro_area,"Olympia-Lacey-Tumwater, WA",141,19,8669,6140,,,,1.4
+metro_area,"Kankakee, IL",141,24,3198,2266,,,,4.5
+metro_area,"Rochester, MN",141,20,5400,3829,,,,1.8
+metro_area,"Provo-Orem-Lehi, UT",141,16,8571,6080,,,,2.3
+metro_area,"Great Falls, MT",141,32,1780,1265,,,,3.3
+metro_area,"Bay City, MI",140,29,2845,2026,,,,1.1
+metro_area,"Utica-Rome, NY",140,15,8569,6106,,,,4.7
+metro_area,"Kahului-Wailuku, HI",140,19,5255,3746,,,,1.6
+metro_area,"Hilton Head Island-Bluffton-Port Royal, SC",140,32,4634,3310,,,,3.7
+metro_area,"Naples-Marco Island, FL",140,22,8639,6171,,,,1.3
+metro_area,"Santa Maria-Santa Barbara, CA",140,13,12447,8902,,,,5.2
+metro_area,"Fort Smith, AR-OK",139,24,4351,3125,,,,1.3
+metro_area,"Panama City-Panama City Beach, FL",139,22,5711,4104,,,,2.6
+metro_area,"Wichita, KS",139,12,16320,11730,,,,2.1
+metro_area,"Prescott Valley-Prescott, AZ",139,27,4759,3421,,,,1.8
+metro_area,"Monroe, MI",139,27,3363,2419,,,,0.9
+metro_area,"Harrisburg-Carlisle, PA",139,12,16515,11907,,,,3.4
+metro_area,"Erie, PA",138,15,8129,5883,,,,5.0
+metro_area,"Mount Vernon-Anacortes, WA",138,23,3487,2528,,,,1.4
+metro_area,"Johnson City, TN",138,28,4804,3483,,,,3.2
+metro_area,"Knoxville, TN",138,12,19993,14520,,,,2.1
+metro_area,"Traverse City, MI",137,21,3869,2816,,,,1.7
+metro_area,"Kingsport-Bristol, TN-VA",137,20,6248,4561,,,,1.7
+metro_area,"Daphne-Fairhope-Foley, AL",137,34,3935,2876,,,,1.3
+metro_area,"Glens Falls, NY",137,22,3499,2558,,,,3.2
+metro_area,"Janesville-Beloit, WI",137,22,3863,2828,,,,1.6
+metro_area,"Medford, OR",136,24,5511,4042,,,,1.9
+metro_area,"Sioux City, IA-NE-SD",136,25,3558,2617,,,,2.2
+metro_area,"Weirton-Steubenville, WV-OH",136,28,2542,1874,,,,3.2
+metro_area,"Stockton-Lodi, CA",136,10,24713,18237,,,,1.8
+metro_area,"Lexington-Fayette, KY",135,14,13441,9934,,,,3.1
+metro_area,"Visalia, CA",135,13,15073,11154,,,,1.2
+metro_area,"St. Cloud, MN",135,20,4665,3454,,,,4.2
+metro_area,"Worcester, MA",135,10,25804,19121,,,,3.3
+metro_area,"Midland, MI",135,32,1680,1245,,,,1.5
+metro_area,"Hot Springs, AR",135,37,2167,1606,,,,1.7
+metro_area,"Salinas, CA",135,11,14842,11018,,,,4.4
+metro_area,"Lewiston, ID-WA",135,35,1518,1127,,,,2.3
+metro_area,"Cape Coral-Fort Myers, FL",135,12,20236,15033,,,,1.6
+metro_area,"Waco, TX",135,20,7099,5276,,,,3.8
+metro_area,"Alexandria, LA",134,20,4924,3674,,,,4.6
+metro_area,"Merced, CA",134,16,9987,7467,,,,1.5
+metro_area,"Amarillo, TX",134,21,6419,4801,,,,3.8
+metro_area,"Allentown-Bethlehem-Easton, PA-NJ",134,9,25099,18784,,,,2.8
+metro_area,"Saginaw, MI",134,17,5026,3764,,,,3.3
+metro_area,"Spokane-Spokane Valley, WA",134,11,17007,12737,,,,2.6
+metro_area,"Grand Junction, CO",133,27,3732,2800,,,,2.8
+metro_area,"Salem, OR",133,15,12001,9009,,,,3.0
+metro_area,"College Station-Bryan, TX",133,20,6460,4859,,,,6.9
+metro_area,"Waterloo-Cedar Falls, IA",133,19,4049,3048,,,,3.9
+metro_area,"Asheville, NC",133,15,13709,10330,,,,2.3
+metro_area,"Harrisonburg, VA",132,27,3173,2396,,,,6.7
+metro_area,"Trenton-Princeton, NJ",132,14,11444,8649,,,,4.5
+metro_area,"Pueblo, CO",132,20,4778,3613,,,,3.3
+metro_area,"Charleston, WV",132,22,4639,3521,,,,1.6
+metro_area,"Muncie, IN",132,26,2410,1832,,,,7.0
+metro_area,"Evansville, IN",131,19,6503,4949,,,,2.7
+metro_area,"Cheyenne, WY",131,30,2157,1644,,,,1.4
+metro_area,"Modesto, CA",131,13,17283,13205,,,,1.1
+metro_area,"Eugene-Springfield, OR",131,12,11155,8527,,,,2.6
+metro_area,"Huntsville, AL",131,15,13142,10047,,,,2.8
+metro_area,"Las Cruces, NM",131,19,6961,5324,,,,2.4
+metro_area,"Burlington-South Burlington, VT",131,16,6611,5061,,,,5.0
+metro_area,"Lubbock, TX",130,17,8762,6729,,,,4.3
+metro_area,"Santa Fe, NM",130,21,4276,3287,,,,1.7
+metro_area,"North Port-Bradenton-Sarasota, FL",130,13,16573,12742,,,,1.5
+metro_area,"Decatur, AL",130,28,3050,2346,,,,1.5
+metro_area,"Bloomington, IN",130,18,4541,3494,,,,9.0
+metro_area,"Reading, PA",130,12,11660,8972,,,,3.1
+metro_area,"Norwich-New London-Willimantic, CT",130,15,8171,6301,,,,4.1
+metro_area,"Rapid City, SD",130,27,3438,2652,,,,3.3
+metro_area,"Clarksville, TN-KY",129,23,7372,5693,,,,2.8
+metro_area,"Youngstown-Warren, OH",129,12,12004,9277,,,,2.4
+metro_area,"Omaha, NE-IA",129,8,23599,18290,,,,1.7
+metro_area,"Laredo, TX",129,19,6677,5177,,,,1.0
+metro_area,"Des Moines-West Des Moines, IA",129,12,18321,14234,,,,1.8
+metro_area,"Fond du Lac, WI",128,28,2324,1811,,,,3.4
+metro_area,"Racine-Mount Pleasant, WI",128,18,5313,4158,,,,2.5
+metro_area,"Napa, CA",128,22,3620,2835,,,,3.0
+metro_area,"Port St. Lucie, FL",128,17,12741,9980,,,,1.4
+metro_area,"Altoona, PA",128,22,3208,2514,,,,3.4
+metro_area,"Santa Rosa-Petaluma, CA",128,11,15103,11836,,,,2.1
+metro_area,"Albuquerque, NM",127,8,33476,26281,,,,1.5
+metro_area,"Joplin, MO-KS",127,21,4137,3251,,,,1.8
+metro_area,"Cedar Rapids, IA",127,16,7277,5729,,,,2.4
+metro_area,"Florence-Muscle Shoals, AL",127,27,3038,2394,,,,2.3
+metro_area,"Pocatello, ID",127,33,2007,1583,,,,3.1
+metro_area,"Kiryas Joel-Poughkeepsie-Newburgh, NY",126,10,17560,13904,,,,4.4
+metro_area,"Springfield, MO",126,14,9406,7449,,,,2.7
+metro_area,"Albany, OR",126,29,2725,2160,,,,1.3
+metro_area,"Kenosha, WI",126,19,4823,3826,,,,2.3
+metro_area,"Gainesville, GA",126,21,4550,3610,,,,1.2
+metro_area,"St. George, UT",126,32,2713,2155,,,,1.4
+metro_area,"Corvallis, OR",126,26,2171,1725,,,,7.0
+metro_area,"Myrtle Beach-Conway-North Myrtle Beach, SC",126,16,9741,7740,,,,1.8
+metro_area,"Vallejo, CA",126,10,14860,11815,,,,2.3
+metro_area,"Brunswick-St. Simons, GA",126,32,3024,2407,,,,1.3
+metro_area,"Scranton--Wilkes-Barre, PA",126,9,18299,14572,,,,3.5
+metro_area,"Bangor, ME",125,21,3611,2881,,,,4.7
+metro_area,"Hammond, LA",125,27,4318,3455,,,,3.0
+metro_area,"Jonesboro, AR",125,28,3061,2456,,,,2.7
+metro_area,"South Bend-Mishawaka, IN-MI",124,15,8570,6899,,,,3.8
+metro_area,"York-Hanover, PA",124,12,11524,9278,,,,1.7
+metro_area,"Redding, CA",124,19,4600,3705,,,,2.0
+metro_area,"Amherst Town-Northampton, MA",124,21,3759,3035,,,,14.3
+metro_area,"McAllen-Edinburg-Mission, TX",124,12,20911,16899,,,,0.9
+metro_area,"Lansing-East Lansing, MI",123,11,12102,9800,,,,4.4
+metro_area,"Palm Bay-Melbourne-Titusville, FL",123,12,16116,13056,,,,1.4
+metro_area,"Champaign-Urbana, IL",123,16,5857,4768,,,,6.5
+metro_area,"Rocky Mount, NC",122,18,4784,3918,,,,1.7
+metro_area,"Yuba City, CA",122,22,4866,3986,,,,1.3
+metro_area,"Jackson, TN",122,21,4511,3706,,,,3.5
+metro_area,"Pittsfield, MA",122,19,3834,3152,,,,4.7
+metro_area,"Chico, CA",122,16,6186,5086,,,,3.1
+metro_area,"Lakeland-Winter Haven, FL",122,11,22082,18172,,,,2.0
+metro_area,"Akron, OH",121,9,19412,16017,,,,2.3
+metro_area,"Albany-Schenectady-Troy, NY",121,8,26277,21772,,,,4.1
+metro_area,"Anniston-Oxford, AL",120,31,2761,2292,,,,3.7
+metro_area,"Missoula, MT",120,20,4080,3394,,,,2.6
+metro_area,"Lebanon, PA",120,21,3353,2792,,,,2.7
+metro_area,"Lynchburg, VA",120,17,5376,4478,,,,5.0
+metro_area,"Chattanooga, TN-GA",120,12,14130,11778,,,,2.3
+metro_area,"Toledo, OH",120,9,17769,14825,,,,2.4
+metro_area,"Valdosta, GA",120,23,3397,2836,,,,3.5
+metro_area,"Portland-South Portland, ME",120,10,14846,12404,,,,2.4
+metro_area,"Binghamton, NY",120,13,6516,5446,,,,5.0
+metro_area,"Sandusky, OH",120,23,2473,2067,,,,2.7
+metro_area,"Victoria, TX",120,29,2494,2086,,,,1.5
+metro_area,"Barnstable Town, MA",119,21,4195,3514,,,,1.3
+metro_area,"Gulfport-Biloxi, MS",119,15,9473,7945,,,,1.6
+metro_area,"Springfield, OH",119,21,2940,2469,,,,1.9
+metro_area,"Goldsboro, NC",119,25,3007,2529,,,,2.4
+metro_area,"Tyler, TX",119,19,5522,4645,,,,2.7
+metro_area,"Sebastian-Vero Beach-West Vero Corridor, FL",118,27,3429,2894,,,,1.0
+metro_area,"Dayton-Kettering-Beavercreek, OH",118,9,20940,17722,,,,3.0
+metro_area,"Bridgeport-Stamford-Danbury, CT",118,8,24011,20341,,,,1.8
+metro_area,"Greenville-Anderson-Greer, SC",118,10,22129,18754,,,,2.7
+metro_area,"Johnstown, PA",118,17,3039,2581,,,,5.1
+metro_area,"Fort Wayne, IN",118,12,10138,8612,,,,1.4
+metro_area,"Elkhart-Goshen, IN",118,22,4591,3906,,,,1.3
+metro_area,"Charleston-North Charleston, SC",118,11,24106,20513,,,,2.0
+metro_area,"Canton-Massillon, OH",117,11,9637,8210,,,,2.0
+metro_area,"Slidell-Mandeville-Covington, LA",116,18,6004,5164,,,,0.9
+metro_area,"Atlantic City-Hammonton, NJ",116,12,9511,8204,,,,2.1
+metro_area,"Brownsville-Harlingen, TX",116,15,8643,7471,,,,0.8
+metro_area,"Midland, TX",115,30,3091,2685,,,,1.1
+metro_area,"Lake Charles, LA",115,20,5632,4910,,,,1.3
+metro_area,"Roanoke, VA",115,15,7965,6944,,,,2.5
+metro_area,"Kalamazoo-Portage, MI",115,13,6437,5617,,,,3.0
+metro_area,"Peoria, IL",115,12,8655,7553,,,,2.6
+metro_area,"Gainesville, FL",114,12,9575,8364,,,,5.8
+metro_area,"Augusta-Richmond County, GA-SC",114,10,18130,15842,,,,2.5
+metro_area,"Flint, MI",114,11,12096,10607,,,,1.2
+metro_area,"Davenport-Moline-Rock Island, IA-IL",113,11,8988,7921,,,,2.5
+metro_area,"Athens-Clarke County, GA",113,18,5504,4870,,,,5.0
+metro_area,"Syracuse, NY",113,8,18568,16503,,,,5.2
+metro_area,"Longview, TX",113,17,5702,5068,,,,4.0
+metro_area,"Williamsport, PA",112,18,2993,2661,,,,5.0
+metro_area,"Charlottesville, VA",112,15,5546,4941,,,,5.6
+metro_area,"Tuscaloosa, AL",112,16,7552,6746,,,,6.0
+metro_area,"Sherman-Denison, TX",112,25,2561,2291,,,,1.8
+metro_area,"Savannah, GA",112,12,12612,11289,,,,3.0
+metro_area,"Texarkana, TX-AR",111,21,3732,3350,,,,5.0
+metro_area,"Baton Rouge, LA",111,9,25302,22771,,,,3.2
+metro_area,"Rome, GA",111,22,2211,1994,,,,4.3
+metro_area,"Springfield, MA",110,8,15823,14326,,,,2.9
+metro_area,"Lafayette, LA",110,13,11410,10348,,,,1.2
+metro_area,"Spartanburg, SC",110,13,8649,7866,,,,2.2
+metro_area,"Niles, MI",109,18,3391,3098,,,,2.0
+metro_area,"Tallahassee, FL",109,11,11248,10294,,,,6.8
+metro_area,"Kokomo, IN",109,28,1767,1618,,,,1.4
+metro_area,"Yakima, WA",109,14,6297,5768,,,,1.6
+metro_area,"Muskegon-Norton Shores, MI",109,14,5096,4671,,,,3.2
+metro_area,"New Haven, CT",109,8,18447,16968,,,,3.9
+metro_area,"Topeka, KS",109,15,4436,4081,,,,2.5
+metro_area,"Rockford, IL",109,11,8879,8178,,,,1.4
+metro_area,"Killeen-Temple, TX",108,12,11009,10171,,,,5.3
+metro_area,"Waterbury-Shelton, CT",107,11,12729,11861,,,,1.5
+metro_area,"Battle Creek, MI",107,17,3247,3028,,,,2.8
+metro_area,"Hinesville, GA",107,30,2057,1920,,,,3.3
+metro_area,"Montgomery, AL",106,12,10872,10215,,,,3.5
+metro_area,"Hattiesburg, MS",106,22,3606,3392,,,,3.1
+metro_area,"Lancaster, PA",106,12,10879,10288,,,,2.8
+metro_area,"Fayetteville, NC",105,9,9844,9400,,,,4.5
+metro_area,"Winston-Salem, NC",104,9,15759,15177,,,,2.0
+metro_area,"Springfield, IL",104,13,5029,4855,,,,2.0
+metro_area,"Columbus, GA-AL",104,14,9455,9128,,,,3.9
+metro_area,"Decatur, IL",103,15,2784,2690,,,,3.0
+metro_area,"Shreveport-Bossier City, LA",103,11,11166,10889,,,,2.1
+metro_area,"Greenville, NC",102,16,4739,4627,,,,3.4
+metro_area,"Ocala, FL",102,12,8936,8732,,,,2.1
+metro_area,"Dothan, AL",102,13,3491,3432,,,,1.1
+metro_area,"Little Rock-North Little Rock-Conway, AR",102,9,17844,17549,,,,2.1
+metro_area,"Durham-Chapel Hill, NC",101,9,17452,17204,,,,4.4
+metro_area,"Auburn-Opelika, AL",101,16,4326,4271,,,,5.0
+metro_area,"Enid, OK",101,29,1243,1228,,,,2.8
+metro_area,"Greensboro-High Point, NC",100,8,19407,19347,,,,3.6
+metro_area,"Ithaca, NY",100,21,2158,2158,,,,14.9
+metro_area,"Burlington, NC",100,17,3969,3976,,,,3.3
+metro_area,"Mobile, AL",99,10,11000,11113,,,,1.9
+metro_area,"Jackson, MS",99,8,16601,16833,,,,3.8
+metro_area,"Houma-Bayou Cane-Thibodaux, LA",98,18,3964,4025,,,,1.8
+metro_area,"New Orleans-Metairie, LA",98,5,36760,37368,,,,2.0
+metro_area,"Sumter, SC",98,19,2606,2660,,,,2.7
+metro_area,"Macon-Bibb County, GA",96,12,6512,6772,,,,3.4
+metro_area,"Florence, SC",95,13,5050,5311,,,,2.3
+metro_area,"Monroe, LA",95,14,5770,6070,,,,3.3
+metro_area,"Columbia, SC",95,6,20999,22167,,,,3.6
+metro_area,"Warner Robins, GA",95,17,4254,4498,,,,1.6
+metro_area,"Albany, GA",92,14,4454,4824,,,,3.9
+country,United States,127,1,9753058,7691698,42.0,33.8,,

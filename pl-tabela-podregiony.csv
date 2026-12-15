@@ -1,0 +1,92 @@
+level,area,men_per_100_women_not_in_couple,men_not_in_couple_30_39,women_not_in_couple_30_39,men_per_100_women_all_30_39,voivodeship
+subregion,Bialski,159,10544,6627,114,lubelskie
+subregion,Ostrołęcki,159,12774,8031,111,mazowieckie
+subregion,Łomżyński,159,13479,8482,115,podlaskie
+subregion,Siedlecki,159,14066,8863,111,mazowieckie
+subregion,Sandomiersko-jędrzejowski,158,15494,9807,110,świętokrzyskie
+subregion,Ciechanowski,156,11275,7242,110,mazowieckie
+subregion,Sieradzki,152,14715,9708,111,łódzkie
+subregion,Puławski,151,15148,10004,109,lubelskie
+subregion,Radomski,149,21216,14202,109,mazowieckie
+subregion,Suwalski,148,9613,6475,112,podlaskie
+subregion,Chełmsko-zamojski,148,21238,14369,110,lubelskie
+subregion,Skierniewicki,148,12004,8127,109,łódzkie
+subregion,Ełcki,146,10808,7418,112,warmińsko-mazurskie
+subregion,Oświęcimski,144,17440,12092,107,małopolskie
+subregion,Świecki,144,5846,4067,108,kujawsko-pomorskie
+subregion,Piotrkowski,143,18452,12892,107,łódzkie
+subregion,Kaliski,143,21617,15117,108,wielkopolskie
+subregion,Krośnieński,142,15496,10947,107,podkarpackie
+subregion,Leszczyński,141,17323,12263,106,wielkopolskie
+subregion,Tarnobrzeski,141,20752,14716,108,podkarpackie
+subregion,Włocławski,141,11841,8413,108,kujawsko-pomorskie
+subregion,Koniński,141,20681,14713,106,wielkopolskie
+subregion,Szczecinecko-pyrzycki,141,15318,10902,108,zachodniopomorskie
+subregion,Szczeciński,140,19299,13747,108,zachodniopomorskie
+subregion,Inowrocławski,140,11944,8518,107,kujawsko-pomorskie
+subregion,Płocki,140,10492,7490,106,mazowieckie
+subregion,Elbląski,140,18324,13085,109,warmińsko-mazurskie
+subregion,Kielecki,139,25885,18638,107,świętokrzyskie
+subregion,Żyrardowski,138,8603,6223,104,mazowieckie
+subregion,Przemyski,137,12840,9349,106,podkarpackie
+subregion,Nowosądecki,137,16774,12246,105,małopolskie
+subregion,Częstochowski,136,16596,12161,106,śląskie
+subregion,Grudziądzki,136,12833,9415,107,kujawsko-pomorskie
+subregion,Pilski,136,13562,9955,106,wielkopolskie
+subregion,Chojnicki,136,7074,5198,104,pomorskie
+subregion,Nyski,135,13165,9740,107,opolskie
+subregion,Tarnowski,135,15267,11304,105,małopolskie
+subregion,Zielonogórski,134,23300,17336,106,lubuskie
+subregion,Krakowski,134,22488,16783,102,małopolskie
+subregion,Starogardzki,134,15044,11252,106,pomorskie
+subregion,Rybnicki,134,18614,13934,104,śląskie
+subregion,Wrocławski,134,21253,15911,103,dolnośląskie
+subregion,Bielski,133,21627,16270,105,śląskie
+subregion,Tyski,133,12711,9579,104,śląskie
+subregion,Rzeszowski,132,21187,16008,105,podkarpackie
+subregion,Jeleniogórski,132,21503,16261,107,dolnośląskie
+subregion,Sosnowiecki,132,23795,18028,106,śląskie
+subregion,Legnicko-głogowski,132,15200,11542,105,dolnośląskie
+subregion,Słupski,130,11935,9150,105,pomorskie
+subregion,Gorzowski,130,14491,11119,105,lubuskie
+subregion,Koszaliński,130,12993,9983,105,zachodniopomorskie
+subregion,Białostocki,129,18296,14198,106,podlaskie
+subregion,Wałbrzyski,129,24714,19191,106,dolnośląskie
+subregion,Gdański,129,18482,14365,101,pomorskie
+subregion,Olsztyński,129,22032,17126,104,warmińsko-mazurskie
+subregion,Łódzki,128,12579,9825,103,łódzkie
+subregion,Bytomski,128,14715,11506,104,śląskie
+subregion,Poznański,128,20938,16418,99,wielkopolskie
+subregion,Nowotarski,126,11254,8955,103,małopolskie
+subregion,Lubelski,125,24254,19375,104,lubelskie
+subregion,Warszawski wschodni,124,20063,16137,99,mazowieckie
+subregion,Gliwicki,122,16233,13284,104,śląskie
+subregion,Katowicki,122,26741,21982,104,śląskie
+subregion,Opolski,118,20133,17026,101,opolskie
+subregion,Bydgosko-toruński,118,27404,23308,101,kujawsko-pomorskie
+subregion,Miasto Szczecin,117,16338,13946,103,zachodniopomorskie
+subregion,Warszawski zachodni,117,20874,17873,97,mazowieckie
+subregion,Miasto Wrocław,112,31246,27956,103,dolnośląskie
+subregion,Miasto Łódź,111,25949,23337,101,łódzkie
+subregion,Trójmiejski,109,29864,27363,100,pomorskie
+subregion,Miasto Poznań,108,23303,21505,101,wielkopolskie
+subregion,Miasto Kraków,104,34128,32681,100,małopolskie
+subregion,Miasto Warszawa,96,77009,80104,94,mazowieckie
+region,Mazowiecki regionalny,151,78423,52058,109,
+region,Świętokrzyskie,145,41381,28447,108,
+region,Podlaskie,142,41385,29158,110,
+region,Lubelskie,141,71181,50370,108,
+region,Podkarpackie,138,70268,51017,106,
+region,Warmińsko-mazurskie,136,51169,37621,107,
+region,Lubuskie,133,37790,28447,106,
+region,Zachodniopomorskie,132,63951,48572,106,
+region,Łódzkie,131,83702,63884,105,
+region,Wielkopolskie,131,117428,89978,104,
+region,Kujawsko-pomorskie,130,69860,53714,105,
+region,Śląskie,129,151041,116746,105,
+region,Dolnośląskie,125,113913,90859,104,
+region,Małopolskie,125,117350,94069,103,
+region,Opolskie,124,33298,26762,103,
+region,Pomorskie,122,82395,67339,102,
+region,Warszawski stołeczny,103,117938,114116,95,
+country,Polska,129,1342453,1043165,104,

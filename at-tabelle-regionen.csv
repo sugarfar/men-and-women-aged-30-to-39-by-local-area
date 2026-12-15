@@ -1,0 +1,37 @@
+level,area,men_per_100_women_not_in_couple,men_not_in_couple_30_39,women_not_in_couple_30_39,men_per_100_women_all_30_39,state,districts
+region,Mühlviertel,178,4580,2571,106,Oberösterreich,"Freistadt, Perg, Rohrbach, Urfahr-Umgebung (teilweise)"
+region,Innviertel,168,7285,4324,107,Oberösterreich,"Braunau am Inn, Grieskirchen, Ried im Innkreis, Schärding"
+region,Lungau,163,571,351,106,Salzburg,Tamsweg
+region,Bludenz-Bregenzer Wald,161,2377,1476,105,Vorarlberg,"Bludenz, Bregenz (teilweise)"
+region,Oststeiermark,159,6370,4009,105,Steiermark,"Hartberg-Fürstenfeld, Südoststeiermark, Weiz"
+region,Steyr-Kirchdorf,158,3641,2298,106,Oberösterreich,"Kirchdorf an der Krems, Steyr-Land, Steyr (Stadt)"
+region,Östliche Obersteiermark,155,3672,2376,107,Steiermark,"Bruck-Mürzzuschlag, Leoben"
+region,Mostviertel-Eisenwurzen,154,5959,3874,103,Niederösterreich,"Amstetten, Melk, Scheibbs, Waidhofen an der Ybbs (Stadt)"
+region,Unterkärnten,152,3666,2412,105,Kärnten,"Sankt Veit an der Glan, Völkermarkt, Wolfsberg"
+region,Traunviertel,152,5921,3899,104,Oberösterreich,"Gmunden, Vöcklabruck"
+region,Waldviertel,151,5341,3540,104,Niederösterreich,"Gmünd, Horn, Krems-Land, Waidhofen an der Thaya, Zwettl, Krems an der Donau (Stadt)"
+region,Westliche Obersteiermark,149,2356,1578,106,Steiermark,"Murau, Murtal"
+region,Osttirol,148,1243,838,102,Tirol,Lienz
+region,Weinviertel,147,2885,1967,102,Niederösterreich,"Gänserndorf (teilweise), Hollabrunn, Mistelbach (teilweise)"
+region,Tiroler Oberland,146,2661,1825,102,Tirol,"Imst, Landeck"
+region,West- und Südsteiermark,144,4798,3343,101,Steiermark,"Deutschlandsberg, Leibnitz, Voitsberg"
+region,Mittelburgenland,143,902,629,99,Burgenland,Oberpullendorf
+region,Graz,143,14899,10429,107,Steiermark,"Graz-Umgebung, Graz (Stadt)"
+region,Linz-Wels,142,16527,11618,105,Oberösterreich,"Eferding, Linz-Land, Urfahr-Umgebung (teilweise), Wels-Land, Linz (Stadt), Wels (Stadt)"
+region,Außerfern,142,911,643,103,Tirol,Reutte
+region,Südburgenland,141,2365,1673,100,Burgenland,"Güssing, Jennersdorf, Oberwart"
+region,Pinzgau-Pongau,141,4004,2844,102,Salzburg,"Sankt Johann im Pongau, Zell am See"
+region,Oberkärnten,141,3127,2222,103,Kärnten,"Feldkirchen, Hermagor, Spittal an der Drau"
+region,Sankt Pölten,137,3932,2863,101,Niederösterreich,"Sankt Pölten-Land (teilweise), Sankt Pölten (Stadt)"
+region,Niederösterreich-Süd,135,6338,4680,101,Niederösterreich,"Baden (teilweise), Lilienfeld, Neunkirchen, Wiener Neustadt-Land, Wiener Neustadt (Stadt)"
+region,Tiroler Unterland,133,6693,5017,100,Tirol,"Kitzbühel, Kufstein, Schwaz"
+region,Rheintal-Bodenseegebiet,133,7785,5837,101,Vorarlberg,"Bregenz (teilweise), Dornbirn, Feldkirch"
+region,Liezen,130,1831,1407,102,Steiermark,Liezen
+region,Salzburg und Umgebung,129,10506,8175,101,Salzburg,"Hallein, Salzburg-Umgebung, Salzburg (Stadt)"
+region,Wiener Umland/Südteil,128,8019,6264,98,Niederösterreich,"Baden (teilweise), Bruck an der Leitha, Mödling"
+region,Wiener Umland/Nordteil,126,7271,5757,96,Niederösterreich,"Gänserndorf (teilweise), Korneuburg, Mistelbach (teilweise), Sankt Pölten-Land (teilweise), Tulln"
+region,Innsbruck,126,9576,7584,101,Tirol,"Innsbruck-Land, Innsbruck (Stadt)"
+region,Klagenfurt-Villach,125,8034,6433,99,Kärnten,"Klagenfurt-Land, Villach-Land, Klagenfurt (Stadt), Villach (Stadt)"
+region,Nordburgenland,124,3734,3003,96,Burgenland,"Eisenstadt-Umgebung, Mattersburg, Neusiedl am See, Eisenstadt (Stadt), Rust (Stadt)"
+region,Wien,121,71810,59505,102,Wien,Wien
+country,Österreich,134,251590,187264,102,,

@@ -1,0 +1,271 @@
+level,area,men_per_100_women_never_married,men_never_married_30_39,women_never_married_30_39,men_per_100_women_all_30_39,region,macro_region,province
+province,Ragusa,166,13002,7823,113,Sicilia,,
+province,Agrigento,160,13286,8286,104,Sicilia,,
+province,Crotone,156,6147,3940,107,Calabria,,
+province,Trapani,156,15380,9885,108,Sicilia,,
+province,Vibo Valentia,155,5698,3665,105,Calabria,,
+province,Foggia,154,23429,15189,112,Puglia,,
+province,Matera,154,8009,5193,113,Basilicata,,
+province,Caltanissetta,151,7956,5284,103,Sicilia,,
+province,Cuneo,149,21667,14578,109,Piemonte,,
+province,Potenza,148,13663,9219,110,Basilicata,,
+province,Barletta-Andria-Trani,147,12710,8627,103,Puglia,,
+province,Mantova,147,14994,10185,107,Lombardia,,
+province,Campobasso,147,8973,6103,113,Molise,,
+province,Benevento,147,10552,7200,108,Campania,,
+province,Gorizia,146,4675,3198,109,Friuli-Venezia Giulia,,
+province,Reggio di Calabria,145,17338,11933,101,Calabria,,
+province,Pordenone,144,11409,7896,107,Friuli-Venezia Giulia,,
+province,Catanzaro,144,13354,9244,105,Calabria,,
+province,Avellino,144,16423,11373,107,Campania,,
+province,Sondrio,144,6754,4682,109,Lombardia,,
+province,Enna,144,5589,3875,104,Sicilia,,
+province,Piacenza,144,10572,7334,106,Emilia-Romagna,,
+province,Caserta,144,33581,23312,100,Campania,,
+province,Alessandria,144,14940,10407,109,Piemonte,,
+province,Isernia,143,3432,2403,112,Molise,,
+province,Cremona,143,13245,9287,105,Lombardia,,
+province,L'Aquila,142,12247,8616,110,Abruzzo,,
+province,Lecco,142,12467,8777,107,Lombardia,,
+province,Lodi,142,9011,6349,106,Lombardia,,
+province,Salerno,142,42300,29815,104,Campania,,
+province,Cosenza,141,27480,19439,105,Calabria,,
+province,Vercelli,141,6261,4431,108,Piemonte,,
+province,Latina,141,24018,17049,108,Lazio,,
+province,Brescia,141,47731,33904,104,Lombardia,,
+province,Modena,140,29070,20715,107,Emilia-Romagna,,
+province,Bergamo,140,42526,30311,104,Lombardia,,
+province,Vicenza,140,32930,23533,107,Veneto,,
+province,Siracusa,140,14996,10733,104,Sicilia,,
+province,Asti,139,7102,5093,105,Piemonte,,
+province,Reggio nell'Emilia,139,20658,14850,107,Emilia-Romagna,,
+province,Savona,139,9169,6596,107,Liguria,,
+province,Novara,138,13712,9923,105,Piemonte,,
+province,Frosinone,138,19166,13876,107,Lazio,,
+province,La Spezia,138,8313,6020,109,Liguria,,
+province,Pavia,138,20987,15218,106,Lombardia,,
+province,Bari,138,44544,32348,102,Puglia,,
+province,Macerata,137,11680,8503,106,Marche,,
+province,Verbano-Cusio-Ossola,137,5570,4056,106,Piemonte,,
+province,Viterbo,137,12891,9393,109,Lazio,,
+province,Imperia,137,7980,5817,107,Liguria,,
+province,Rovigo,137,8552,6245,107,Veneto,,
+province,Ascoli Piceno,137,8103,5930,107,Marche,,
+province,Chieti,136,14372,10531,105,Abruzzo,,
+province,Rieti,136,6639,4875,113,Lazio,,
+province,Verona,136,35461,26059,103,Veneto,,
+province,Ancona,136,18136,13340,107,Marche,,
+province,Nuoro,136,8539,6282,110,Sardegna,,
+province,Grosseto,136,8049,5926,108,Toscana,,
+province,Arezzo,136,13234,9745,108,Toscana,,
+province,Como,136,23325,17212,105,Lombardia,,
+province,Bolzano/Bozen,135,21133,15601,106,Trentino-Alto Adige/Südtirol,,
+province,Ferrara,135,12557,9282,108,Emilia-Romagna,,
+province,Treviso,135,32068,23720,104,Veneto,,
+province,Taranto,135,21146,15644,102,Puglia,,
+province,Trento,135,22261,16493,106,Trentino-Alto Adige/Südtirol,,
+province,Brindisi,135,15123,11212,104,Puglia,,
+province,Massa-Carrara,135,7038,5224,105,Toscana,,
+province,Napoli,135,107268,79632,100,Campania,,
+province,Fermo,135,6498,4825,105,Marche,,
+province,Parma,134,18858,14037,105,Emilia-Romagna,,
+province,Palermo,134,39250,29250,99,Sicilia,,
+province,Pesaro e Urbino,133,13543,10145,105,Marche,,
+province,Teramo,133,12396,9291,106,Abruzzo,,
+province,Belluno,133,7669,5766,109,Veneto,,
+province,Varese,133,32754,24696,102,Lombardia,,
+province,Udine,132,18551,14020,104,Friuli-Venezia Giulia,,
+province,Biella,132,5869,4449,106,Piemonte,,
+province,Venezia,132,29804,22643,103,Veneto,,
+province,Trieste,131,9141,6964,108,Friuli-Venezia Giulia,,
+province,Padova,131,36729,27999,104,Veneto,,
+province,Genova,131,30407,23195,105,Liguria,,
+province,Forlì-Cesena,131,14817,11320,105,Emilia-Romagna,,
+province,Prato,131,10721,8193,105,Toscana,,
+province,Siena,131,9984,7640,106,Toscana,,
+province,Pisa,131,16625,12724,104,Toscana,,
+province,Catania,130,39607,30377,100,Sicilia,,
+province,Perugia,130,24542,18834,103,Umbria,,
+province,Lucca,130,14062,10798,103,Toscana,,
+province,Oristano,130,6422,4935,108,Sardegna,,
+province,Terni,130,7924,6097,104,Umbria,,
+province,Pistoia,130,10651,8199,101,Toscana,,
+province,Livorno,130,11577,8937,104,Toscana,,
+province,Sud Sardegna,129,13913,10755,108,Sardegna,,
+province,Lecce,129,29520,22846,102,Puglia,,
+province,Messina,129,23175,17966,101,Sicilia,,
+province,Valle d'Aosta/Vallée d'Aoste,129,4563,3540,102,Valle d'Aosta/Vallée d'Aoste,,
+province,Ravenna,129,13750,10681,104,Emilia-Romagna,,
+province,Torino,129,87684,68119,105,Piemonte,,
+province,Sassari,129,20344,15813,105,Sardegna,,
+province,Monza e della Brianza,128,33315,26117,101,Lombardia,,
+province,Milano,127,146108,115171,104,Lombardia,,
+province,Pescara,126,12444,9847,102,Abruzzo,,
+province,Rimini,125,12912,10353,99,Emilia-Romagna,,
+province,Bologna,124,43920,35318,103,Emilia-Romagna,,
+province,Roma,122,177303,145450,102,Lazio,,
+province,Firenze,119,39511,33152,100,Toscana,,
+province,Cagliari,119,18231,15373,103,Sardegna,,
+region,Basilicata,150,21672,14412,111,,Sud,
+region,Molise,146,12405,8506,113,,Sud,
+region,Calabria,145,70017,48221,104,,Sud,
+region,Sicilia,139,172241,123479,102,,Isole,
+region,Campania,139,210124,151332,101,,Sud,
+region,Puglia,138,146472,105866,104,,Sud,
+region,Friuli-Venezia Giulia,136,43776,32078,106,,Nord-est,
+region,Marche,136,57960,42743,106,,Centro,
+region,Trentino-Alto Adige/Südtirol,135,43394,32094,106,,Nord-est,
+region,Veneto,135,183213,135965,105,,Nord-est,
+region,Piemonte,134,162805,121056,106,,Nord-ovest,
+region,Abruzzo,134,51459,38285,106,,Sud,
+region,Liguria,134,55869,41628,106,,Nord-ovest,
+region,Lombardia,134,403217,301909,104,,Nord-ovest,
+region,Emilia-Romagna,132,177114,133890,105,,Nord-est,
+region,Umbria,130,32466,24931,103,,Centro,
+region,Valle d'Aosta/Vallée d'Aoste,129,4563,3540,102,,Nord-ovest,
+region,Toscana,128,141452,110538,103,,Centro,
+region,Sardegna,127,67449,53158,106,,Isole,
+region,Lazio,126,240017,190643,103,,Centro,
+macro_region,Sud,140,512149,366622,103,,,
+macro_region,Isole,136,239690,176637,103,,,
+macro_region,Nord-est,134,447497,334027,105,,,
+macro_region,Nord-ovest,134,626454,468133,105,,,
+macro_region,Centro,128,471895,368855,104,,,
+municipality,Vittoria,205,2809,1371,122,,,Ragusa
+municipality,Foggia,168,6150,3664,126,,,Foggia
+municipality,Mazara del Vallo,162,1711,1058,104,,,Trapani
+municipality,Marsala,160,2867,1789,110,,,Trapani
+municipality,Corigliano-Rossano,156,3039,1943,105,,,Cosenza
+municipality,Pordenone,155,2223,1435,115,,,Pordenone
+municipality,Lamezia Terme,154,2577,1676,106,,,Catanzaro
+municipality,Ancona,153,4375,2865,119,,,Ancona
+municipality,Gela,151,1984,1311,100,,,Caltanissetta
+municipality,Agrigento,151,2129,1411,108,,,Agrigento
+municipality,Carpi,150,3320,2214,116,,,Modena
+municipality,Barletta,148,3190,2153,104,,,Barletta-Andria-Trani
+municipality,Caltanissetta,148,2202,1488,112,,,Caltanissetta
+municipality,Bisceglie,146,1961,1339,105,,,Barletta-Andria-Trani
+municipality,Altamura,146,2484,1699,102,,,Bari
+municipality,Crotone,146,2368,1623,106,,,Crotone
+municipality,Alessandria,146,3796,2606,113,,,Alessandria
+municipality,Andria,145,2669,1843,99,,,Barletta-Andria-Trani
+municipality,Novara,145,4235,2925,109,,,Novara
+municipality,Trani,145,2077,1436,105,,,Barletta-Andria-Trani
+municipality,Cinisello Balsamo,144,2942,2042,110,,,Milano
+municipality,Trapani,144,2187,1521,108,,,Trapani
+municipality,Matera,143,2404,1679,108,,,Matera
+municipality,Ragusa,143,2918,2043,108,,,Ragusa
+municipality,La Spezia,142,3851,2704,111,,,La Spezia
+municipality,Afragola,142,2060,1450,97,,,Napoli
+municipality,Cerignola,142,2206,1555,103,,,Foggia
+municipality,Anzio,142,2494,1760,109,,,Roma
+municipality,Vigevano,141,2241,1585,102,,,Pavia
+municipality,Manfredonia,141,1966,1392,102,,,Foggia
+municipality,Cremona,141,2815,2002,108,,,Cremona
+municipality,Cuneo,141,2286,1626,109,,,Cuneo
+municipality,Forlì,140,4485,3204,111,,,Forlì-Cesena
+municipality,Como,140,3745,2681,111,,,Como
+municipality,Reggio nell'Emilia,140,7449,5336,110,,,Reggio nell'Emilia
+municipality,Venezia,139,9094,6534,109,,,Venezia
+municipality,Molfetta,139,1930,1387,100,,,Bari
+municipality,Arezzo,139,3982,2863,112,,,Arezzo
+municipality,Trento,139,5382,3870,111,,,Trento
+municipality,Bitonto,139,1870,1345,99,,,Bari
+municipality,Ardea,138,2042,1477,109,,,Roma
+municipality,Viterbo,138,2922,2114,112,,,Viterbo
+municipality,Piacenza,138,3999,2894,105,,,Piacenza
+municipality,Acerra,138,1916,1387,96,,,Napoli
+municipality,Modica,138,1921,1392,100,,,Ragusa
+municipality,Tivoli,138,2470,1792,112,,,Roma
+municipality,Brescia,138,8416,6109,107,,,Brescia
+municipality,Aprilia,138,3142,2282,108,,,Latina
+municipality,Castellammare di Stabia,137,1967,1432,101,,,Napoli
+municipality,Pomezia,137,2695,1967,110,,,Roma
+municipality,Grosseto,137,3146,2304,107,,,Grosseto
+municipality,Carrara,137,2255,1652,106,,,Massa-Carrara
+municipality,Modena,136,8341,6121,108,,,Modena
+municipality,Pavia,136,3596,2649,114,,,Pavia
+municipality,L'Aquila,135,3224,2380,111,,,L'Aquila
+municipality,Treviso,135,3456,2556,110,,,Treviso
+municipality,Faenza,135,2101,1556,107,,,Ravenna
+municipality,Bolzano/Bozen,134,4092,3051,107,,,Bolzano/Bozen
+municipality,Guidonia Montecelio,134,3745,2796,108,,,Roma
+municipality,Vicenza,134,4479,3348,106,,,Vicenza
+municipality,Siracusa,133,4469,3350,104,,,Siracusa
+municipality,Bagheria,133,1695,1272,97,,,Palermo
+municipality,Imola,133,2638,1981,104,,,Bologna
+municipality,Massa,133,2583,1944,106,,,Massa-Carrara
+municipality,Busto Arsizio,133,3216,2425,102,,,Varese
+municipality,Udine,133,4114,3104,106,,,Udine
+municipality,Giugliano in Campania,132,5143,3886,99,,,Napoli
+municipality,Torre del Greco,132,2634,1991,95,,,Napoli
+municipality,Brindisi,132,3282,2482,106,,,Brindisi
+municipality,Trieste,132,8313,6287,109,,,Trieste
+municipality,Velletri,132,2134,1616,107,,,Roma
+municipality,Asti,132,2702,2049,102,,,Asti
+municipality,Napoli,132,34130,25898,102,,,Napoli
+municipality,Varese,132,3075,2336,105,,,Varese
+municipality,Benevento,132,2219,1686,105,,,Benevento
+municipality,Pisa,132,4700,3573,110,,,Pisa
+municipality,Sanremo,131,2090,1590,105,,,Imperia
+municipality,Prato,131,8436,6420,104,,,Prato
+municipality,Padova,131,9652,7369,109,,,Padova
+municipality,Potenza,131,2369,1811,105,,,Potenza
+municipality,Genova,131,21777,16652,106,,,Genova
+municipality,Gallarate,131,2070,1584,100,,,Varese
+municipality,Latina,131,5457,4180,105,,,Latina
+municipality,Legnano,130,2326,1784,99,,,Milano
+municipality,Teramo,130,2242,1720,107,,,Teramo
+municipality,Bari,130,11877,9114,103,,,Bari
+municipality,Marano di Napoli,130,2058,1580,96,,,Napoli
+municipality,Ferrara,130,5166,3973,107,,,Ferrara
+municipality,Terni,130,3952,3046,104,,,Terni
+municipality,Savona,130,2081,1604,101,,,Savona
+municipality,Taranto,130,7189,5550,103,,,Taranto
+municipality,Acireale,129,1794,1390,97,,,Catania
+municipality,Pesaro,129,3555,2756,104,,,Pesaro e Urbino
+municipality,Torino,129,40070,31122,107,,,Torino
+municipality,Parma,129,9272,7202,105,,,Parma
+municipality,Livorno,128,5461,4250,103,,,Livorno
+municipality,Rho,128,2054,1603,104,,,Milano
+municipality,Pozzuoli,128,2840,2223,97,,,Napoli
+municipality,Palermo,128,20965,16429,99,,,Palermo
+municipality,Lucca,127,3441,2703,103,,,Lucca
+municipality,Reggio di Calabria,127,5600,4400,97,,,Reggio di Calabria
+municipality,Perugia,127,6632,5216,105,,,Perugia
+municipality,Viareggio,127,2333,1839,104,,,Lucca
+municipality,Caserta,126,2779,2200,101,,,Caserta
+municipality,Verona,126,10429,8271,101,,,Verona
+municipality,Salerno,126,4765,3787,100,,,Salerno
+municipality,Bergamo,126,5122,4071,102,,,Bergamo
+municipality,Catanzaro,126,3154,2513,102,,,Catanzaro
+municipality,Foligno,125,2072,1651,98,,,Perugia
+municipality,Fano,125,2256,1798,101,,,Pesaro e Urbino
+municipality,Civitavecchia,125,1938,1546,100,,,Roma
+municipality,Fiumicino,125,3433,2739,102,,,Roma
+municipality,Catania,125,12166,9718,102,,,Catania
+municipality,Pistoia,125,3146,2513,99,,,Pistoia
+municipality,Ravenna,125,5708,4571,102,,,Ravenna
+municipality,Cesena,125,3590,2875,102,,,Forlì-Cesena
+municipality,Casoria,125,2465,1978,94,,,Napoli
+municipality,Sassari,125,5219,4189,107,,,Sassari
+municipality,Cosenza,124,2443,1970,97,,,Cosenza
+municipality,Lecce,123,4032,3265,104,,,Lecce
+municipality,Milano,123,73268,59360,106,,,Milano
+municipality,Messina,123,8188,6638,98,,,Messina
+municipality,Rimini,123,5879,4775,99,,,Rimini
+municipality,Sesto San Giovanni,123,3507,2853,102,,,Milano
+municipality,Monza,122,4680,3827,99,,,Monza e della Brianza
+municipality,Avellino,122,2040,1677,100,,,Avellino
+municipality,Quartu Sant'Elena,121,2903,2391,103,,,Cagliari
+municipality,Pescara,121,4752,3941,101,,,Pescara
+municipality,Moncalieri,120,2079,1730,99,,,Torino
+municipality,Montesilvano,120,2084,1736,97,,,Pescara
+municipality,Roma,119,117271,98745,101,,,Roma
+municipality,Bologna,118,20893,17655,102,,,Bologna
+municipality,Cagliari,116,6296,5433,103,,,Cagliari
+municipality,Olbia,115,2696,2338,95,,,Sassari
+municipality,Siena,113,2095,1848,99,,,Siena
+municipality,Portici,113,1606,1427,91,,,Napoli
+municipality,Firenze,109,15640,14337,96,,,Firenze
+country,Italia,134,2297685,1714274,104,,,

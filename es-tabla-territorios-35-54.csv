@@ -1,0 +1,206 @@
+level,area,men_per_100_women_never_married,men_never_married_35_54,women_never_married_35_54,men_per_100_women_all_35_54,region,province
+province,Teruel,168,6824,4053,112,Aragón,
+province,Jaén,166,27083,16308,105,Andalucía,
+province,Lleida,162,24934,15413,114,Cataluña,
+province,Cuenca,161,10590,6581,109,Castilla-La Mancha,
+province,Huesca,157,13446,8562,111,Aragón,
+province,Ciudad Real,155,23766,15371,104,Castilla-La Mancha,
+province,Albacete,153,21347,13988,106,Castilla-La Mancha,
+province,Castellón/Castelló,150,31362,20924,103,Comunitat Valenciana,
+province,Soria,147,5253,3562,109,Castilla y León,
+province,Zamora,147,10096,6859,107,Castilla y León,
+province,Almería,146,44040,30074,109,Andalucía,
+province,Palencia,146,9608,6574,105,Castilla y León,
+province,Burgos,144,21637,14977,105,Castilla y León,
+province,Córdoba,144,34488,23905,100,Andalucía,
+province,Cáceres,144,21070,14619,103,Extremadura,
+province,Murcia,143,80595,56168,104,Región de Murcia,
+province,Toledo,143,38188,26669,105,Castilla-La Mancha,
+province,Ceuta,143,3860,2697,107,Ceuta,
+province,Segovia,143,8742,6134,104,Castilla y León,
+province,Ávila,142,8775,6161,104,Castilla y León,
+province,Badajoz,142,34421,24229,101,Extremadura,
+province,Guadalajara,141,16022,11388,106,Castilla-La Mancha,
+province,Navarra,139,30720,22022,102,Comunidad Foral de Navarra,
+province,La Rioja,139,17016,12231,102,La Rioja,
+province,Tarragona,139,44611,32101,104,Cataluña,
+province,Alicante/Alacant,136,102784,75606,101,Comunitat Valenciana,
+province,Valencia/València,136,143156,105339,101,Comunitat Valenciana,
+province,Huelva,134,31061,23118,99,Andalucía,
+province,Zaragoza,134,51238,38219,101,Aragón,
+province,Gipuzkoa,133,38539,28874,101,País Vasco,
+province,León,133,27467,20654,101,Castilla y León,
+province,Granada,133,50342,37894,100,Andalucía,
+province,Cádiz,132,70190,53118,99,Andalucía,
+province,Lugo,131,19593,14931,100,Galicia,
+province,Valladolid,131,29512,22545,100,Castilla y León,
+province,Ourense,131,17141,13109,100,Galicia,
+province,Cantabria,130,33720,25986,98,Cantabria,
+province,Sevilla,130,99684,76898,98,Andalucía,
+province,Girona,130,42929,33121,104,Cataluña,
+province,Bizkaia,129,66394,51445,100,País Vasco,
+province,Asturias,128,57948,45289,98,Principado de Asturias,
+province,Araba/Álava,128,19419,15185,102,País Vasco,
+province,Salamanca,127,17240,13628,98,Castilla y León,
+province,Illes Balears,126,81930,65019,104,Illes Balears,
+province,Melilla,126,3483,2766,99,Melilla,
+province,Pontevedra,124,58726,47452,98,Galicia,
+province,Las Palmas,123,92540,75477,101,Canarias,
+province,A Coruña,123,65559,53477,98,Galicia,
+province,Barcelona,122,335446,275165,101,Cataluña,
+province,Málaga,121,101479,83536,97,Andalucía,
+province,Santa Cruz de Tenerife,121,79919,65888,99,Canarias,
+province,Madrid,110,389886,353140,95,Comunidad de Madrid,
+region,Castilla-La Mancha,149,109913,73997,105,,
+region,Región de Murcia,143,80595,56168,104,,
+region,Ceuta,143,3860,2697,107,,
+region,Extremadura,143,55491,38848,102,,
+region,Aragón,141,71508,50834,104,,
+region,Comunidad Foral de Navarra,139,30720,22022,102,,
+region,La Rioja,139,17016,12231,102,,
+region,Comunitat Valenciana,137,277302,201869,101,,
+region,Castilla y León,137,138330,101094,102,,
+region,Andalucía,133,458367,344851,100,,
+region,País Vasco,130,124352,95504,101,,
+region,Cantabria,130,33720,25986,98,,
+region,Principado de Asturias,128,57948,45289,98,,
+region,Illes Balears,126,81930,65019,104,,
+region,Melilla,126,3483,2766,99,,
+region,Cataluña,126,447920,355800,102,,
+region,Galicia,125,161019,128969,98,,
+region,Canarias,122,172459,141365,100,,
+region,Comunidad de Madrid,110,389886,353140,95,,
+municipality,El Ejido,164,5250,3195,114,,Almería
+municipality,Alcoi/Alcoy,159,2899,1825,103,,Alicante/Alacant
+municipality,Lorca,148,4772,3220,109,,Murcia
+municipality,Lleida,148,8103,5476,109,,Lleida
+municipality,Cartagena,146,10534,7217,102,,Murcia
+municipality,Gandia,144,4240,2947,102,,Valencia/València
+municipality,Ceuta,143,3860,2697,107,,Ceuta
+municipality,Sanlúcar de Barrameda,140,3796,2709,101,,Cádiz
+municipality,Irun,138,3418,2476,104,,Gipuzkoa
+municipality,Molina de Segura,138,3915,2838,100,,Murcia
+municipality,Orihuela,137,3742,2729,99,,Alicante/Alacant
+municipality,Roquetas de Mar,137,6711,4900,110,,Almería
+municipality,Sagunt/Sagunto,136,3661,2695,100,,Valencia/València
+municipality,Manresa,135,3834,2831,102,,Barcelona
+municipality,Sant Vicent del Raspeig/San Vicente del Raspeig,135,3364,2488,99,,Alicante/Alacant
+municipality,Alcalá de Guadaíra,135,4132,3066,100,,Sevilla
+municipality,Elx/Elche,135,13303,9888,101,,Alicante/Alacant
+municipality,Motril,134,3210,2398,99,,Granada
+municipality,Castelló de la Plana/Castellón de la Plana,133,9047,6805,96,,Castellón/Castelló
+municipality,Jaén,132,4914,3723,98,,Jaén
+municipality,Granollers,132,3402,2579,106,,Barcelona
+municipality,Torremolinos,132,4917,3731,106,,Málaga
+municipality,Algeciras,132,6720,5101,100,,Cádiz
+municipality,Cerdanyola del Vallès,131,3242,2466,100,,Barcelona
+municipality,Avilés,131,4139,3149,97,,Asturias
+municipality,Chiclana de la Frontera,131,4890,3735,99,,Cádiz
+municipality,Mataró,130,7274,5574,104,,Barcelona
+municipality,Terrassa,130,12185,9383,101,,Barcelona
+municipality,Torrent,130,4261,3287,98,,Valencia/València
+municipality,Ferrol,129,3679,2852,99,,A Coruña
+municipality,San Fernando,129,4671,3623,96,,Cádiz
+municipality,El Puerto de Santa María,129,4921,3820,96,,Cádiz
+municipality,Vélez-Málaga,128,5033,3917,97,,Málaga
+municipality,Rubí,128,4627,3605,102,,Barcelona
+municipality,Murcia,128,24470,19098,99,,Murcia
+municipality,Albacete,128,9604,7523,99,,Albacete
+municipality,El Prat de Llobregat,128,3962,3105,102,,Barcelona
+municipality,Paterna,127,3923,3079,98,,Valencia/València
+municipality,Barakaldo,127,6165,4842,100,,Bizkaia
+municipality,Mérida,127,3318,2609,96,,Badajoz
+municipality,Badalona,127,12669,9962,102,,Barcelona
+municipality,Reus,127,4979,3918,99,,Tarragona
+municipality,La Línea de la Concepción,127,4107,3233,99,,Cádiz
+municipality,Benidorm,126,4479,3541,105,,Alicante/Alacant
+municipality,Viladecans,126,3437,2721,99,,Barcelona
+municipality,Jerez de la Frontera,126,10720,8498,96,,Cádiz
+municipality,Melilla,126,3483,2766,99,,Melilla
+municipality,Santa Coloma de Gramenet,126,6746,5371,105,,Barcelona
+municipality,Sabadell,125,11900,9513,100,,Barcelona
+municipality,Tarragona,125,7021,5636,99,,Tarragona
+municipality,Sant Boi de Llobregat,124,4708,3790,100,,Barcelona
+municipality,Torrejón de Ardoz,124,8771,7069,99,,Madrid
+municipality,Palencia,124,4323,3493,93,,Palencia
+municipality,Arona,124,6621,5352,104,,Santa Cruz de Tenerife
+municipality,Burgos,123,9912,8030,94,,Burgos
+municipality,Alacant/Alicante,123,19732,15999,97,,Alicante/Alacant
+municipality,Torrevieja,123,4292,3485,96,,Alicante/Alacant
+municipality,Vitoria-Gasteiz,123,14867,12076,101,,Araba/Álava
+municipality,Valdemoro,123,4095,3328,96,,Madrid
+municipality,Parla,123,7561,6156,101,,Madrid
+municipality,Coslada,123,4617,3762,99,,Madrid
+municipality,Santa Lucía de Tirajana,123,5687,4635,97,,Las Palmas
+municipality,Aranjuez,123,3093,2524,97,,Madrid
+municipality,Talavera de la Reina,122,4040,3301,94,,Toledo
+municipality,Córdoba,122,15570,12725,95,,Córdoba
+municipality,Dos Hermanas,122,7065,5783,96,,Sevilla
+municipality,Guadalajara,122,4840,3982,96,,Guadalajara
+municipality,Badajoz,121,8311,6851,96,,Badajoz
+municipality,Zaragoza,121,35223,29118,97,,Zaragoza
+municipality,Móstoles,121,13095,10835,100,,Madrid
+municipality,Fuenlabrada,120,10095,8382,96,,Madrid
+municipality,Almería,120,11468,9528,98,,Almería
+municipality,Huelva,120,8118,6752,94,,Huelva
+municipality,Telde,119,8715,7298,98,,Las Palmas
+municipality,Palma,119,28073,23524,102,,Illes Balears
+municipality,Arrecife,119,5269,4418,101,,Las Palmas
+municipality,Cádiz,119,7143,5993,97,,Cádiz
+municipality,Bilbao,119,20491,17204,99,,Bizkaia
+municipality,Cornellà de Llobregat,119,4929,4144,100,,Barcelona
+municipality,Málaga,119,35659,30010,96,,Málaga
+municipality,Ponferrada,119,3629,3058,90,,León
+municipality,Gijón,119,15719,13247,96,,Asturias
+municipality,Alcalá de Henares,118,10886,9211,96,,Madrid
+municipality,Cáceres,118,5353,4531,94,,Cáceres
+municipality,València,118,44091,37397,97,,Valencia/València
+municipality,Valladolid,118,16104,13695,94,,Valladolid
+municipality,Getafe,117,11456,9775,98,,Madrid
+municipality,Castelldefels,117,3970,3392,95,,Barcelona
+municipality,Vilanova i la Geltrú,117,3967,3397,95,,Barcelona
+municipality,San Cristóbal de La Laguna,117,12297,10533,96,,Santa Cruz de Tenerife
+municipality,Las Palmas de Gran Canaria,117,29946,25662,97,,Las Palmas
+municipality,Ciudad Real,116,3746,3222,92,,Ciudad Real
+municipality,Logroño,116,7746,6673,93,,La Rioja
+municipality,Leganés,116,11100,9565,98,,Madrid
+municipality,Alcorcón,116,10101,8732,96,,Madrid
+municipality,Santa Cruz de Tenerife,115,15777,13666,96,,Santa Cruz de Tenerife
+municipality,Vigo,115,18858,16391,94,,Pontevedra
+municipality,Pamplona/Iruña,115,9655,8419,95,,Navarra
+municipality,Mijas,115,5364,4680,95,,Málaga
+municipality,Sevilla,114,37350,32641,94,,Sevilla
+municipality,Estepona,114,4478,3918,93,,Málaga
+municipality,Donostia/San Sebastián,114,10015,8764,96,,Gipuzkoa
+municipality,Ávila,114,2764,2422,90,,Ávila
+municipality,L'Hospitalet de Llobregat,114,16906,14842,101,,Barcelona
+municipality,Rivas-Vaciamadrid,114,5287,4654,95,,Madrid
+municipality,Granadilla de Abona,114,4242,3737,99,,Santa Cruz de Tenerife
+municipality,Getxo,113,3689,3251,93,,Bizkaia
+municipality,Zamora,113,3277,2910,89,,Zamora
+municipality,Santander,112,9630,8629,92,,Cantabria
+municipality,Collado Villalba,111,3712,3333,95,,Madrid
+municipality,Pontevedra,111,4850,4356,91,,Pontevedra
+municipality,Granada,111,12569,11291,92,,Granada
+municipality,Barcelona,111,107868,97168,101,,Barcelona
+municipality,Oviedo,111,12057,10868,92,,Asturias
+municipality,Benalmádena,110,4759,4308,93,,Málaga
+municipality,Fuengirola,109,4501,4142,94,,Málaga
+municipality,Ourense,108,5721,5285,87,,Ourense
+municipality,A Coruña,108,15261,14098,94,,A Coruña
+municipality,San Sebastián de los Reyes,107,5216,4862,93,,Madrid
+municipality,Girona,106,5530,5229,95,,Girona
+municipality,Las Rozas de Madrid,106,3955,3748,90,,Madrid
+municipality,Marbella,105,8944,8524,89,,Málaga
+municipality,Lugo,105,5602,5359,87,,Lugo
+municipality,Alcobendas,104,6146,5887,90,,Madrid
+municipality,Sant Cugat del Vallès,104,4111,3939,89,,Barcelona
+municipality,Madrid,104,200926,192604,94,,Madrid
+municipality,Toledo,104,4463,4307,91,,Toledo
+municipality,Boadilla del Monte,104,2035,1964,88,,Madrid
+municipality,Salamanca,103,7161,6956,85,,Salamanca
+municipality,Santiago de Compostela,103,6117,5959,92,,A Coruña
+municipality,León,102,6573,6438,86,,León
+municipality,Pozuelo de Alarcón,102,3028,2970,86,,Madrid
+municipality,Majadahonda,94,2785,2959,85,,Madrid
+country,España,128,2715819,2118449,100,,

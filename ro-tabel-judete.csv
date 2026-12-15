@@ -1,0 +1,56 @@
+level,area,men_per_100_women_not_in_couple,men_not_in_couple_30_39,women_not_in_couple_30_39,pct_men_not_in_couple,pct_women_not_in_couple,men_per_100_women_not_in_couple_all_residents,men_per_100_women_all_30_39
+county,Olt,194,11142,5746,46.3,27.5,193,115
+county,Vaslui,193,10759,5581,49.5,30.6,195,119
+county,Sălaj,184,5380,2923,39.9,24.1,182,111
+county,Teleorman,183,8825,4829,48.8,30.9,183,116
+county,Tulcea,181,6027,3334,50.4,32.2,185,116
+county,Gorj,178,9466,5312,45.9,28.1,179,109
+county,Ialomița,178,6194,3483,43.3,27.2,180,111
+county,Giurgiu,174,7124,4096,41.1,26.7,182,113
+county,Botoșani,171,11561,6755,44.1,29.9,172,116
+county,Brăila,171,7705,4515,47.0,30.7,173,111
+county,Buzău,168,10755,6392,44.9,29.3,168,110
+county,Harghita,168,8594,5125,43.9,28.2,169,108
+county,Caraș-Severin,166,6999,4219,47.8,32.2,163,112
+county,Suceava,165,15202,9198,37.4,24.3,164,107
+county,Mehedinți,162,6423,3963,46.7,31.4,164,109
+county,Covasna,162,5639,3487,41.5,27.9,161,109
+county,Dâmbovița,161,13995,8688,43.7,29.2,164,108
+county,Vâlcea,161,9525,5915,46.5,30.9,160,107
+county,Alba,161,9548,5941,45.7,30.8,163,108
+county,Bacău,161,17337,10801,46.8,32.0,161,110
+county,Călărași,161,8080,5034,44.3,30.7,160,111
+county,Neamț,160,11907,7436,45.1,30.2,160,107
+county,Bistrița-Năsăud,160,9267,5793,44.9,30.7,161,109
+county,Satu Mare,157,9580,6110,41.3,28.1,158,106
+county,Argeș,156,15208,9737,42.1,28.7,157,106
+county,Vrancea,156,10214,6546,47.8,33.3,157,109
+county,Galați,155,14031,9032,47.1,32.6,158,108
+county,Prahova,155,18841,12169,44.2,30.4,154,107
+county,Maramureș,155,13840,8957,43.9,30.3,155,107
+county,Hunedoara,153,10384,6806,50.5,35.8,154,108
+county,Mureș,148,14182,9599,43.5,31.2,148,106
+county,Arad,145,11949,8262,43.7,32.2,148,106
+county,Iași,144,21043,14643,41.1,30.6,148,107
+county,Bihor,143,15482,10799,41.2,30.3,144,105
+county,Dolj,142,15680,11037,41.2,30.1,145,104
+county,Constanța,138,19566,14229,44.0,33.0,139,103
+county,Sibiu,137,10762,7854,39.7,30.3,137,105
+county,Brașov,133,16313,12259,43.1,33.7,135,104
+county,Timiș,128,21754,17028,43.3,35.3,129,104
+county,Cluj,124,21217,17157,40.8,33.4,125,101
+county,Ilfov,103,16707,16202,35.3,31.8,105,93
+county,București,99,61985,62741,46.8,44.1,100,93
+nuts1_region,Macroregiunea Doi,159,156107,98462,44.5,30.6,160,109
+nuts2_region,Nord-Est,161,87809,54414,43.2,29.4,163,110
+nuts2_region,Sud-Est,155,68298,44048,46.2,32.1,157,108
+nuts1_region,Macroregiunea Patru,151,103322,68288,45.0,31.9,152,107
+nuts2_region,Sud-Vest Oltenia,163,52236,31973,44.6,29.5,164,108
+nuts2_region,Vest,141,51086,36315,45.3,34.3,142,106
+nuts1_region,Macroregiunea Unu,146,139804,96004,42.4,30.7,146,106
+nuts2_region,Centru,147,65038,44265,42.9,30.9,148,106
+nuts2_region,Nord-Vest,145,74766,51739,41.9,30.5,145,105
+nuts1_region,Macroregiunea Trei,124,156959,126979,43.8,35.6,125,100
+nuts2_region,Sud-Muntenia,163,78267,48036,43.8,29.3,164,109
+nuts2_region,București-Ilfov,100,78692,78943,43.8,40.9,101,93
+country,România,143,556192,389733,43.8,32.3,144,105
